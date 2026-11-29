@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-28T17:33:14+00:00",
+ "generated": "2026-11-29T17:52:34+00:00",
  "window": {
-  "from": "2026-11-14",
-  "to": "2026-11-28"
+  "from": "2026-11-15",
+  "to": "2026-11-29"
  },
- "facility_count": 298,
- "document_count": 573,
+ "facility_count": 300,
+ "document_count": 575,
  "missing_coordinates": 0,
  "by_county": {
   "DUVAL": 36,
@@ -16,8 +16,8 @@
   "MIAMI-DADE": 12,
   "ORANGE": 11,
   "BAY": 10,
+  "JACKSON": 10,
   "MARION": 10,
-  "JACKSON": 9,
   "POLK": 9,
   "PALM BEACH": 8,
   "VOLUSIA": 8,
@@ -30,9 +30,9 @@
   "HOLMES": 5,
   "LAKE": 5,
   "LEE": 5,
+  "MANATEE": 5,
   "PASCO": 5,
   "COLUMBIA": 4,
-  "MANATEE": 4,
   "ST. LUCIE": 4,
   "BAKER": 3,
   "HARDEE": 3,
@@ -2921,6 +2921,22 @@
    "lon": -85.036944
   },
   {
+   "id": "8509397",
+   "name": "FIRST UNITED METHODIST CHURCH MARIANNA",
+   "address": "120 W LAFAYETTE ST",
+   "city": "MARIANNA",
+   "county": "JACKSON",
+   "documents": [
+    {
+     "date": "2026-11-24",
+     "subject": "FWN 11.24.26 FOR 12.8.26, MW INSTALLATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5264812.1"
+    }
+   ],
+   "lat": 30.775193,
+   "lon": -85.229754
+  },
+  {
    "id": "9202391",
    "name": "HENRY ARNOLD FORD CO PROPERTY",
    "address": "5265 BROWN STREET",
@@ -3691,6 +3707,22 @@
    ],
    "lat": 27.461862,
    "lon": -82.582991
+  },
+  {
+   "id": "8624374",
+   "name": "CITGO-RIVERSIDE #411",
+   "address": "1127 MANATEE AVE E",
+   "city": "BRADENTON",
+   "county": "MANATEE",
+   "documents": [
+    {
+     "date": "2026-11-23",
+     "subject": "FWN 11.23.26 FOR 11.30-12.18.26 RAC",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5264811.1"
+    }
+   ],
+   "lat": 27.495362,
+   "lon": -82.550949
   },
   {
    "id": "8510927",
@@ -4875,7 +4907,7 @@
     {
      "date": "2026-11-23",
      "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5263037.1"
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5262576.1"
     },
     {
      "date": "2026-11-23",
