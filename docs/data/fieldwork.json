@@ -1,21 +1,21 @@
 {
- "generated": "2026-11-29T17:52:34+00:00",
+ "generated": "2026-11-30T22:36:28+00:00",
  "window": {
-  "from": "2026-11-15",
-  "to": "2026-11-29"
+  "from": "2026-11-16",
+  "to": "2026-11-30"
  },
- "facility_count": 300,
- "document_count": 575,
+ "facility_count": 304,
+ "document_count": 585,
  "missing_coordinates": 0,
  "by_county": {
   "DUVAL": 36,
-  "PINELLAS": 19,
+  "PINELLAS": 20,
+  "BROWARD": 16,
   "LEON": 16,
-  "BROWARD": 15,
   "HILLSBOROUGH": 14,
-  "MIAMI-DADE": 12,
+  "MIAMI-DADE": 13,
+  "BAY": 11,
   "ORANGE": 11,
-  "BAY": 10,
   "JACKSON": 10,
   "MARION": 10,
   "POLK": 9,
@@ -341,6 +341,27 @@
    ],
    "lat": 30.192105,
    "lon": -85.625244
+  },
+  {
+   "id": "8500704",
+   "name": "CHEVRON #47818",
+   "address": "600 HARRISON AVE",
+   "city": "PANAMA CITY",
+   "county": "BAY",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5264834.1"
+    },
+    {
+     "date": "2026-11-30",
+     "subject": "C79C95 - TASK # 3 - FIELD NOTICE - CHEVRON 47818 - DEC 2026",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5264833.1"
+    }
+   ],
+   "lat": 30.159174,
+   "lon": -85.660009
   },
   {
    "id": "8838764",
@@ -936,6 +957,27 @@
    ],
    "lat": 26.058659,
    "lon": -80.144066
+  },
+  {
+   "id": "8502756",
+   "name": "TEXACO #100708",
+   "address": "2901 N FEDERAL HWY",
+   "city": "POMPANO BEACH",
+   "county": "BROWARD",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5264837.1"
+    },
+    {
+     "date": "2026-11-30",
+     "subject": "C7184C - TASK # 4 - FIELD NOTICE",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5264838.1"
+    }
+   ],
+   "lat": 26.267689,
+   "lon": -80.099092
   },
   {
    "id": "8626568",
@@ -2361,6 +2403,16 @@
    "county": "HIGHLANDS",
    "documents": [
     {
+     "date": "2026-11-30",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5264842.1"
+    },
+    {
+     "date": "2026-11-30",
+     "subject": "C7E867 - TASK # 2 - FIELD NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5264841.1"
+    },
+    {
      "date": "2026-11-23",
      "subject": "PRP SUBMISSION CONFIRMATION",
      "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5262565.1"
@@ -3119,7 +3171,7 @@
     {
      "date": "2026-11-18",
      "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5260686.1"
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5260688.1"
     },
     {
      "date": "2026-11-18",
@@ -4060,6 +4112,27 @@
    ],
    "lat": 25.927769,
    "lon": -80.20275
+  },
+  {
+   "id": "8942698",
+   "name": "GDG SERVICES INC",
+   "address": "14275 SW 142ND AVE",
+   "city": "MIAMI",
+   "county": "MIAMI-DADE",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5264836.1"
+    },
+    {
+     "date": "2026-11-30",
+     "subject": "C83C4C - TASK # 2 - FIELD NOTICE - GDG SVCS - DEC 2026",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5264835.1"
+    }
+   ],
+   "lat": 25.634716,
+   "lon": -80.422316
   },
   {
    "id": "8504770",
@@ -5187,6 +5260,27 @@
    "lon": -82.787185
   },
   {
+   "id": "8623863",
+   "name": "UNION 76-SOUTHSIDE",
+   "address": "575 45TH AVE S",
+   "city": "SAINT PETERSBURG",
+   "county": "PINELLAS",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5264840.1"
+    },
+    {
+     "date": "2026-11-30",
+     "subject": "C74FA2 - TASK # 5 - FIELD NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5264839.1"
+    }
+   ],
+   "lat": 27.728062,
+   "lon": -82.640281
+  },
+  {
    "id": "9200492",
    "name": "UP WITH LIFE MINISTRIES INC",
    "address": "901 N MYRTLE AVE",
@@ -5789,7 +5883,7 @@
     {
      "date": "2026-11-23",
      "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5263236.1"
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5263229.1"
     },
     {
      "date": "2026-11-23",
