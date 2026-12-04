@@ -1,49 +1,51 @@
 {
- "generated": "2026-12-03T11:36:55+00:00",
+ "generated": "2026-12-04T17:59:04+00:00",
  "window": {
-  "from": "2026-11-19",
-  "to": "2026-12-03"
+  "from": "2026-11-20",
+  "to": "2026-12-04"
  },
- "facility_count": 324,
- "document_count": 613,
+ "facility_count": 335,
+ "document_count": 634,
  "missing_coordinates": 0,
  "by_county": {
-  "DUVAL": 42,
-  "PINELLAS": 30,
-  "HILLSBOROUGH": 23,
-  "BROWARD": 13,
+  "DUVAL": 43,
+  "PINELLAS": 31,
+  "HILLSBOROUGH": 22,
+  "ORANGE": 15,
+  "VOLUSIA": 14,
+  "BAY": 12,
+  "BROWARD": 12,
   "LEON": 12,
-  "MIAMI-DADE": 12,
-  "ORANGE": 12,
-  "BAY": 11,
   "POLK": 11,
   "ESCAMBIA": 10,
+  "JACKSON": 10,
+  "MIAMI-DADE": 10,
   "PASCO": 10,
-  "JACKSON": 9,
-  "VOLUSIA": 9,
-  "ALACHUA": 7,
-  "COLLIER": 7,
-  "PALM BEACH": 7,
-  "MANATEE": 6,
-  "MARION": 6,
+  "PALM BEACH": 9,
+  "COLLIER": 8,
+  "MANATEE": 7,
+  "MARION": 7,
+  "ALACHUA": 6,
   "BREVARD": 5,
-  "HOLMES": 5,
-  "JEFFERSON": 5,
-  "COLUMBIA": 4,
-  "GADSDEN": 4,
+  "COLUMBIA": 5,
+  "GADSDEN": 5,
+  "JEFFERSON": 4,
   "SEMINOLE": 4,
   "ST. LUCIE": 4,
   "CLAY": 3,
   "HARDEE": 3,
   "HERNANDO": 3,
   "HIGHLANDS": 3,
+  "HOLMES": 3,
   "LAKE": 3,
   "LEE": 3,
-  "NASSAU": 3,
-  "PUTNAM": 3,
-  "ST. JOHNS": 3,
   "SUWANNEE": 3,
+  "TAYLOR": 3,
   "INDIAN RIVER": 2,
+  "NASSAU": 2,
+  "OSCEOLA": 2,
+  "PUTNAM": 2,
+  "ST. JOHNS": 2,
   "UNION": 2,
   "WAKULLA": 2,
   "WASHINGTON": 2,
@@ -61,9 +63,7 @@
   "MARTIN": 1,
   "MONROE": 1,
   "OKEECHOBEE": 1,
-  "OSCEOLA": 1,
   "SANTA ROSA": 1,
-  "TAYLOR": 1,
   "WALTON": 1
  },
  "facilities": [
@@ -166,32 +166,6 @@
    ],
    "lat": 29.646044,
    "lon": -82.320869
-  },
-  {
-   "id": "8518081",
-   "name": "STOP & GO #8",
-   "address": "9700 NW 39TH AVE",
-   "city": "GAINESVILLE",
-   "county": "ALACHUA",
-   "documents": [
-    {
-     "date": "2026-11-19",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261202.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "C82B74 - TASK # 2 - STOP AND GO 8 GWS FIELD NOTIFICATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261201.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "C82B74 - TASK # 1 - STOP AND GO 8 MWI FIELD NOTIFICATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261175.1"
-    }
-   ],
-   "lat": 29.689286,
-   "lon": -82.449537
   },
   {
    "id": "8500220",
@@ -417,6 +391,22 @@
    ],
    "lat": 30.435988,
    "lon": -85.424945
+  },
+  {
+   "id": "ERIC_13052",
+   "name": "GP ST. ANDREWS SUBSTATION",
+   "address": "ENVIRONMENTAL AFFAIRS",
+   "city": "PENSACOLA",
+   "county": "BAY",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "subject": "FIELD WORK NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/5.571818.1"
+    }
+   ],
+   "lat": 30.178698,
+   "lon": -85.693895
   },
   {
    "id": "8500581",
@@ -729,11 +719,6 @@
      "date": "2026-11-30",
      "subject": "FIELDWORK NOTIFICATION - PORT EVERGLADES STUDY AREA 35 (06_8942977) (PO#C7C979) 12-7-26",
      "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5265232.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "FIELD EVENTS NOTIFICATION - DECEMBER 2026, PORT EVERGLADES COMMON AREA, PIER 1 (SA23) & PIER 2 (SA19)",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261246.1"
     }
    ],
    "lat": 26.081946,
@@ -790,22 +775,6 @@
    ],
    "lat": 26.318714,
    "lon": -80.091144
-  },
-  {
-   "id": "8627628",
-   "name": "SOUTH PARK MARATHON",
-   "address": "3325 PEMBROKE RD",
-   "city": "HOLLYWOOD",
-   "county": "BROWARD",
-   "documents": [
-    {
-     "date": "2026-11-19",
-     "subject": "FIELD NOTIFICATION (LPH RECOVERY)",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261841.1"
-    }
-   ],
-   "lat": 25.99617,
-   "lon": -80.176719
   },
   {
    "id": "8501800",
@@ -1013,6 +982,22 @@
    "lon": -81.382907
   },
   {
+   "id": "ERIC_11940",
+   "name": "LAPLAYA GOLF CLUB MAINTENANCE AREA",
+   "address": "220 CYPRESS WAY EAST",
+   "city": "NAPLES",
+   "county": "COLLIER",
+   "documents": [
+    {
+     "date": "2026-12-01",
+     "subject": "FIELD WORK NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/5.571855.1"
+    }
+   ],
+   "lat": 26.279751,
+   "lon": -81.769439
+  },
+  {
    "id": "8945066",
    "name": "PELICAN PIER MARINA",
    "address": "1085 BALD EAGLE DR",
@@ -1051,6 +1036,16 @@
    "city": "MARCO ISLAND",
    "county": "COLLIER",
    "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267147.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C640F3 - TASK # 5 - CANCELLED FIELD WORK",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267146.1"
+    },
     {
      "date": "2026-11-23",
      "subject": "PRP SUBMISSION CONFIRMATION",
@@ -1127,6 +1122,27 @@
    ],
    "lat": 30.179617,
    "lon": -82.68617
+  },
+  {
+   "id": "8839703",
+   "name": "DISCOUNT FOOD MART",
+   "address": "7692 SW US 27",
+   "city": "FORT WHITE",
+   "county": "COLUMBIA",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267041.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C748A7 - TASK # 2 - FIELD ACTIVITIES NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267042.1"
+    }
+   ],
+   "lat": 29.922821,
+   "lon": -82.713677
   },
   {
    "id": "8503401",
@@ -1250,20 +1266,25 @@
    "lon": -81.628388
   },
   {
-   "id": "8521682",
-   "name": "ALLIED SYSTEMS LTD",
-   "address": "2511 LANE AVE N",
+   "id": "9201770",
+   "name": "ALS TOWING SERVICE",
+   "address": "2055 W BEAVER ST",
    "city": "JACKSONVILLE",
    "county": "DUVAL",
    "documents": [
     {
-     "date": "2026-11-19",
-     "subject": "",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261421.1"
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267760.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C6B3FD - TASK # 3 - FIELD WORK NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267761.1"
     }
    ],
-   "lat": 30.354433,
-   "lon": -81.747526
+   "lat": 30.33382,
+   "lon": -81.694423
   },
   {
    "id": "8506691",
@@ -1290,27 +1311,6 @@
    ],
    "lat": 30.333744,
    "lon": -81.676188
-  },
-  {
-   "id": "8507331",
-   "name": "BD PETRO USA LLC",
-   "address": "6115 SAINT AUGUSTINE RD",
-   "city": "JACKSONVILLE",
-   "county": "DUVAL",
-   "documents": [
-    {
-     "date": "2026-11-19",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5260953.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "OWENS OIL WA FIELD NOTIFICATION - FIELDWORK NOTIFICATION ONLY",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5260952.1"
-    }
-   ],
-   "lat": 30.259127,
-   "lon": -81.625752
   },
   {
    "id": "8629533",
@@ -1941,6 +1941,38 @@
    "lon": -81.667219
   },
   {
+   "id": "8507221",
+   "name": "SUNRISE FOOD MART #17",
+   "address": "4023 SOUTHSIDE BLVD",
+   "city": "JACKSONVILLE",
+   "county": "DUVAL",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267541.1"
+    }
+   ],
+   "lat": 30.274376,
+   "lon": -81.558539
+  },
+  {
+   "id": "8507147",
+   "name": "SUNRISE FOOD MART #21",
+   "address": "4354 BLANDING BLVD",
+   "city": "JACKSONVILLE",
+   "county": "DUVAL",
+   "documents": [
+    {
+     "date": "2026-12-01",
+     "subject": "",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267537.1"
+    }
+   ],
+   "lat": 30.26188,
+   "lon": -81.740678
+  },
+  {
    "id": "8841061",
    "name": "SUNSHINE FOOD MART #258",
    "address": "3000 EDGEWOOD AVE",
@@ -2014,11 +2046,6 @@
      "date": "2026-11-30",
      "subject": "",
      "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5265382.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261418.1"
     }
    ],
    "lat": 30.276574,
@@ -2260,6 +2287,27 @@
    ],
    "lat": 30.580839,
    "lon": -84.696949
+  },
+  {
+   "id": "8508465",
+   "name": "GULF OAKS LLC",
+   "address": "603 JEFFERSON ST E",
+   "city": "QUINCY",
+   "county": "GADSDEN",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267712.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C72A88 - TASK # 2 - NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267711.1"
+    }
+   ],
+   "lat": 30.586406,
+   "lon": -84.567856
   },
   {
    "id": "8508399",
@@ -2649,27 +2697,6 @@
    "lon": -82.50041
   },
   {
-   "id": "8521220",
-   "name": "7-ELEVEN FOOD STORE #26767",
-   "address": "13949 W HILLSBOROUGH AVE",
-   "city": "TAMPA",
-   "county": "HILLSBOROUGH",
-   "documents": [
-    {
-     "date": "2026-11-19",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5260852.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "C6EC2D - TASK # 4 - FIELD NOTIFICATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5260851.1"
-    }
-   ],
-   "lat": 28.033908,
-   "lon": -82.648052
-  },
-  {
    "id": "8625417",
    "name": "7-ELEVEN STORE #38437",
    "address": "802 E MARTIN LUTHER KING BLVD",
@@ -2783,6 +2810,16 @@
    "county": "HILLSBOROUGH",
    "documents": [
     {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5266930.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C6EC6A - TASK # 4 - FIELDWORK NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5266931.1"
+    },
+    {
      "date": "2026-11-25",
      "subject": "PRP SUBMISSION CONFIRMATION",
      "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5264304.1"
@@ -2803,6 +2840,16 @@
    "city": "TAMPA",
    "county": "HILLSBOROUGH",
    "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267027.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C6FB95 - TASK # 7 - FIELD WORK NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267028.1"
+    },
     {
      "date": "2026-11-24",
      "subject": "PRP SUBMISSION CONFIRMATION",
@@ -2869,7 +2916,7 @@
     {
      "date": "2026-11-24",
      "subject": "NOTICE OF FIELD ACTIVITIES_AFVR EVENT NOTIFICATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5266830.1"
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5266831.1"
     }
    ],
    "lat": 28.06445,
@@ -2972,6 +3019,11 @@
    "county": "HILLSBOROUGH",
    "documents": [
     {
+     "date": "2026-12-01",
+     "subject": "NOTICE OF FIELD ACTIVITIES_06-22-2023 DISCHARGE",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267174.1"
+    },
+    {
      "date": "2026-11-23",
      "subject": "NOTICE OF FIELD ACTIVITIES",
      "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5266825.1"
@@ -2991,11 +3043,6 @@
      "date": "2026-11-30",
      "subject": "NOTICE OF FIELD ACTIVITIES",
      "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5266823.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "NOTICE OF FIELD ACTIVITIES",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5266833.1"
     }
    ],
    "lat": 27.966827,
@@ -3076,22 +3123,6 @@
    "lon": -82.407215
   },
   {
-   "id": "8734254",
-   "name": "CORNER HOUSE CONVENIENCE",
-   "address": "2166 N HWY 79",
-   "city": "BONIFAY",
-   "county": "HOLMES",
-   "documents": [
-    {
-     "date": "2026-11-19",
-     "subject": "FWN-FACID#308734254-PO#C6868E-TK3",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5262124.1"
-    }
-   ],
-   "lat": 30.821678,
-   "lon": -85.66972
-  },
-  {
    "id": "8735593",
    "name": "EXPRESS LANE #769 - FL0024",
    "address": "1102 N WAUKESHA ST",
@@ -3132,32 +3163,6 @@
    ],
    "lat": 30.892506,
    "lon": -86.03556
-  },
-  {
-   "id": "8509127",
-   "name": "MILCO MART #2",
-   "address": "HWY 81 S",
-   "city": "PONCE DE LEON",
-   "county": "HOLMES",
-   "documents": [
-    {
-     "date": "2026-11-19",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261070.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "FWN-FACID#308509127-PO#C6E577-TK2",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5262122.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "C6E577 - TASK # 2 - FIELD NOTIFICATION-GROUNDWATER SAMPLING",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261071.1"
-    }
-   ],
-   "lat": 30.709509,
-   "lon": -85.933574
   },
   {
    "id": "9201201",
@@ -3242,6 +3247,27 @@
    ],
    "lat": 30.768742,
    "lon": -85.227015
+  },
+  {
+   "id": "8943642",
+   "name": "BAXTER COUNTRY STORE",
+   "address": "2969 SANDRIDGE CHURCH RD",
+   "city": "SNEADS",
+   "county": "JACKSON",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267814.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C6D32F - TASK # 3 - NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267813.1"
+    }
+   ],
+   "lat": 30.778845,
+   "lon": -84.993571
   },
   {
    "id": "9201823",
@@ -3426,27 +3452,6 @@
    ],
    "lat": 30.41118,
    "lon": -83.910987
-  },
-  {
-   "id": "8509714",
-   "name": "Eli Roberts & Sons Inc",
-   "address": "735 E WASHINGTON ST",
-   "city": "MONTICELLO",
-   "county": "JEFFERSON",
-   "documents": [
-    {
-     "date": "2026-11-19",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261062.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "C7C0A8 - TASK # 2 - ELI ROBERTS AND SONS WA FIELD NOTIFICATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261061.1"
-    }
-   ],
-   "lat": 30.544209,
-   "lon": -83.864518
   },
   {
    "id": "8839826",
@@ -3701,25 +3706,20 @@
    "lon": -84.30025
   },
   {
-   "id": "9201129",
-   "name": "DAYS INN SOUTH",
-   "address": "3100 APALACHEE PKWY",
+   "id": "8510279",
+   "name": "GATE #1195",
+   "address": "1660 W TENNESSEE ST UNIT 1",
    "city": "TALLAHASSEE",
    "county": "LEON",
    "documents": [
     {
-     "date": "2026-11-19",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261261.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "C7204F - TASK # 5 - FIELD NOTIFICATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261260.1"
+     "date": "2026-12-02",
+     "subject": "C6DB22 - TK4 GWS FWN",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267628.1"
     }
    ],
-   "lat": 30.427838,
-   "lon": -84.225789
+   "lat": 30.449342,
+   "lon": -84.308971
   },
   {
    "id": "8510265",
@@ -3813,6 +3813,16 @@
    "county": "LEON",
    "documents": [
     {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267820.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C83CB0 - TASK # 2 - NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267821.1"
+    },
+    {
      "date": "2026-12-01",
      "subject": "PRP SUBMISSION CONFIRMATION",
      "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5265988.1"
@@ -3899,12 +3909,12 @@
     {
      "date": "2026-12-01",
      "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5266672.1"
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5266675.1"
     },
     {
      "date": "2026-12-01",
      "subject": "C825AE - TASK # 2 - FIELD WORK NOTICE",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5266673.1"
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5266676.1"
     }
    ],
    "lat": 30.419668,
@@ -4012,6 +4022,22 @@
    "lon": -82.706875
   },
   {
+   "id": "8510960",
+   "name": "PSM21 LLC DBA KIRYA FOOD MART",
+   "address": "2612 MANATEE AVE E",
+   "city": "BRADENTON",
+   "county": "MANATEE",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "VOLUNARY GWS ON 12-09-2026",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267090.1"
+    }
+   ],
+   "lat": 27.495994,
+   "lon": -82.53064
+  },
+  {
    "id": "8511348",
    "name": "APEC-BELLEVIEW (CHEVRON) #306",
    "address": "5408 SE ABSHIER BLVD",
@@ -4073,6 +4099,27 @@
    ],
    "lat": 29.187311,
    "lon": -82.129467
+  },
+  {
+   "id": "9602603",
+   "name": "IMPERIAL GAS STATION",
+   "address": "3448 NW GAINESVILLE RD *** SEE FAC ID#9202488***",
+   "city": "OCALA",
+   "county": "MARION",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267070.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C7606A - TASK # 2 - IMPERIAL GAS FIELD NOTIFICATION DEC 26-JAN 27",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267069.1"
+    }
+   ],
+   "lat": 29.222943,
+   "lon": -82.150351
   },
   {
    "id": "8518879",
@@ -4169,22 +4216,6 @@
    "lon": -80.242525
   },
   {
-   "id": "8505587",
-   "name": "ALBERCAR U-GAS",
-   "address": "4700 NW 27TH AVE",
-   "city": "MIAMI",
-   "county": "MIAMI-DADE",
-   "documents": [
-    {
-     "date": "2026-11-19",
-     "subject": "FIELD WORK NOTIFICATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5262312.1"
-    }
-   ],
-   "lat": 25.817811,
-   "lon": -80.240842
-  },
-  {
    "id": "9818069",
    "name": "BRICKELL CHRYSLER DODGE JEEP RAM",
    "address": "701-721 SW 8TH ST",
@@ -4241,22 +4272,6 @@
    ],
    "lat": 25.634716,
    "lon": -80.422316
-  },
-  {
-   "id": "8504878",
-   "name": "HI-TEST STATION",
-   "address": "14301 NW 7TH AVE",
-   "city": "MIAMI",
-   "county": "MIAMI-DADE",
-   "documents": [
-    {
-     "date": "2026-11-19",
-     "subject": "FIELD WORK NOTIFICATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5262321.1"
-    }
-   ],
-   "lat": 25.905718,
-   "lon": -80.211271
   },
   {
    "id": "8944781",
@@ -4422,32 +4437,6 @@
    "lon": -80.813591
   },
   {
-   "id": "9202064",
-   "name": "AMELIA ISLAND PLANTATION-AMELIA LINKS",
-   "address": "201 SEA MARSH RD",
-   "city": "FERNANDINA BEACH",
-   "county": "NASSAU",
-   "documents": [
-    {
-     "date": "2026-11-19",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5260967.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "C82324 - TASK # 2 - FIELD ACTIVITIES NOTIFICATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5260966.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261081.1"
-    }
-   ],
-   "lat": 30.558184,
-   "lon": -81.452161
-  },
-  {
    "id": "8512162",
    "name": "FAST FUEL #475",
    "address": "542322 US HWY 301",
@@ -4564,6 +4553,27 @@
    "lon": -81.432403
   },
   {
+   "id": "8512733",
+   "name": "ALL AMERICAN SLEEPER CAB",
+   "address": "2532 EUNICE AVE",
+   "city": "ORLANDO",
+   "county": "ORANGE",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267459.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C6888F - TASK # 6 - FIELD ACTIVITY NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267458.1"
+    }
+   ],
+   "lat": 28.576616,
+   "lon": -81.423198
+  },
+  {
    "id": "8521475",
    "name": "ATLAS HELD LLC",
    "address": "5949 SADLER RD",
@@ -4627,6 +4637,27 @@
    "lon": -81.352522
   },
   {
+   "id": "8512984",
+   "name": "EQUITY ONE INC",
+   "address": "4720 S KIRKMAN RD",
+   "city": "ORLANDO",
+   "county": "ORANGE",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267469.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C83C8D - TASK # 2 - FIELD WORK NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267470.1"
+    }
+   ],
+   "lat": 28.493621,
+   "lon": -81.459631
+  },
+  {
    "id": "8512862",
    "name": "FORMER COASTAL MART #689",
    "address": "1020 E COLONIAL DR",
@@ -4648,12 +4679,38 @@
    "lon": -81.365804
   },
   {
+   "id": "8513552",
+   "name": "HIGHWAY USA",
+   "address": "14991 W COLONIAL DR",
+   "city": "WINTER GARDEN",
+   "county": "ORANGE",
+   "documents": [
+    {
+     "date": "2026-12-01",
+     "subject": "FWN-PO-C682AF-TK6-488513552",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267242.1"
+    }
+   ],
+   "lat": 28.551667,
+   "lon": -81.607856
+  },
+  {
    "id": "8521752",
    "name": "MELWEB SIGNS INC",
    "address": "1400 N ORANGE BLOSSOM TRL",
    "city": "ORLANDO",
    "county": "ORANGE",
    "documents": [
+    {
+     "date": "2026-12-01",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5266958.1"
+    },
+    {
+     "date": "2026-12-01",
+     "subject": "C82A3C - TASK # 2 - FIELD NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5266957.1"
+    },
     {
      "date": "2026-11-20",
      "subject": "PRP SUBMISSION CONFIRMATION",
@@ -4779,6 +4836,22 @@
    "lon": -81.274678
   },
   {
+   "id": "8735492",
+   "name": "YATES OIL #308",
+   "address": "1120 W VINE ST",
+   "city": "KISSIMMEE",
+   "county": "OSCEOLA",
+   "documents": [
+    {
+     "date": "2026-12-01",
+     "subject": "FWN-PO-C729CF-TK4-498735492",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267237.1"
+    }
+   ],
+   "lat": 28.304236,
+   "lon": -81.415567
+  },
+  {
    "id": "8513995",
    "name": "CITGO BROADWAY",
    "address": "35 PORT RD 865 BROADWAY",
@@ -4863,6 +4936,22 @@
    "lon": -80.07965
   },
   {
+   "id": "ERIC_10537",
+   "name": "PHILIPS COMPONENTS, FORMER MEPCO CENTRALAB, SOLITRON DEVICES",
+   "address": "1440 WEST INDIANTOWN ROAD",
+   "city": "JUPITER",
+   "county": "PALM BEACH",
+   "documents": [
+    {
+     "date": "2026-12-01",
+     "subject": "FWN - GW SAMPLING DECEMBER 2026",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/5.571795.1"
+    }
+   ],
+   "lat": 26.933621,
+   "lon": -80.12121
+  },
+  {
    "id": "8841477",
    "name": "RIVIERA PETROLEUM AND FOOD INC",
    "address": "1501 W BLUE HERON BLVD",
@@ -4903,6 +4992,27 @@
    ],
    "lat": 26.66373,
    "lon": -80.71617
+  },
+  {
+   "id": "8630766",
+   "name": "ST ANDREWS SCHOOL - BLDG 18 - STUDENT COMMONS",
+   "address": "3900 JOG RD",
+   "city": "BOCA RATON",
+   "county": "PALM BEACH",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267362.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C6F4DA - TASK # 4 - FIELD EVENT NOTICE",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267364.1"
+    }
+   ],
+   "lat": 26.385085,
+   "lon": -80.146278
   },
   {
    "id": "8514049",
@@ -4975,6 +5085,16 @@
    "city": "DADE CITY",
    "county": "PASCO",
    "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267268.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C755BB - TASK # 3 - FIELD NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267267.1"
+    },
     {
      "date": "2026-11-30",
      "subject": "PRP SUBMISSION CONFIRMATION",
@@ -5153,6 +5273,22 @@
    "lon": -82.76565
   },
   {
+   "id": "8515422",
+   "name": "AMOCO-MISSOURI",
+   "address": "1595 S MISSOURI AVE 1585 S MISSOURI AVE",
+   "city": "CLEARWATER",
+   "county": "PINELLAS",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "subject": "FIELD WORK NOTIFICATION PO#C6CC8E TK2 RE",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267762.1"
+    }
+   ],
+   "lat": 27.939111,
+   "lon": -82.786956
+  },
+  {
    "id": "8515369",
    "name": "APR C STORES LLC",
    "address": "751 CLEARWATER & LARGO RD",
@@ -5183,7 +5319,7 @@
     {
      "date": "2026-11-23",
      "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5262570.1"
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5263043.1"
     },
     {
      "date": "2026-11-23",
@@ -5267,7 +5403,7 @@
     {
      "date": "2026-11-23",
      "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5262576.1"
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5263037.1"
     },
     {
      "date": "2026-11-23",
@@ -5957,27 +6093,6 @@
    "lon": -81.782781
   },
   {
-   "id": "9801463",
-   "name": "FORMER DAVES ELECTRIC",
-   "address": "540 HWY 207 RIGHT OF WAY",
-   "city": "EAST PALATKA",
-   "county": "PUTNAM",
-   "documents": [
-    {
-     "date": "2026-11-19",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261147.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "C68F52 - TASK # 6 - FIELD NOTIFICATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261148.1"
-    }
-   ],
-   "lat": 29.655689,
-   "lon": -81.594325
-  },
-  {
    "id": "8736520",
    "name": "LEWIS OIL CO. INC (ROZIER SITE)",
    "address": "1100 WASHINGTON ST",
@@ -6141,27 +6256,6 @@
    "lon": -81.334851
   },
   {
-   "id": "8515938",
-   "name": "CHEVRON-207",
-   "address": "2628 STATE RD 207",
-   "city": "ELKTON",
-   "county": "ST. JOHNS",
-   "documents": [
-    {
-     "date": "2026-11-19",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261264.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "C83C39 - TASK # 2 - CHEVRON 207 FIELD NOTIFICATION PRE-DRILL",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261265.1"
-    }
-   ],
-   "lat": 29.823824,
-   "lon": -81.379936
-  },
-  {
    "id": "8516008",
    "name": "TRACTOR DEPOT INC",
    "address": "301 NORTH MAIN ST & LATTIN ST",
@@ -6204,27 +6298,6 @@
    "lon": -80.370287
   },
   {
-   "id": "8516138",
-   "name": "BP 2829",
-   "address": "2829 OKEECHOBEE RD",
-   "city": "FORT PIERCE",
-   "county": "ST. LUCIE",
-   "documents": [
-    {
-     "date": "2026-11-19",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261284.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "C83C9B - TASK # 2 - WORK NOTIFICATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261283.1"
-    }
-   ],
-   "lat": 27.434036,
-   "lon": -80.353966
-  },
-  {
    "id": "8516181",
    "name": "GUATE CENTRO LATIN STORE",
    "address": "13490 ORANGE AVE",
@@ -6246,6 +6319,27 @@
    "lon": -80.462158
   },
   {
+   "id": "8519348",
+   "name": "NOELKE CITRUS INC",
+   "address": "1300 HARTMAN RD",
+   "city": "FORT PIERCE",
+   "county": "ST. LUCIE",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267802.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C6BBB6 - TASK # 5 - FIELD WORK NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267803.1"
+    }
+   ],
+   "lat": 27.434509,
+   "lon": -80.365448
+  },
+  {
    "id": "8518580",
    "name": "TEXACO-RAMADAN",
    "address": "2243 N 25TH ST",
@@ -6255,7 +6349,7 @@
     {
      "date": "2026-11-23",
      "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5263229.1"
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5263236.1"
     },
     {
      "date": "2026-11-23",
@@ -6266,16 +6360,6 @@
      "date": "2026-11-23",
      "subject": "C6ED31 - TASK # 4 - FIELD EVENT NOTIFICATION",
      "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5263228.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261356.1"
-    },
-    {
-     "date": "2026-11-19",
-     "subject": "C6ED31 - TASK # 4 - FIELD EVENT NOTIFICATION - REV",
-     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5261355.1"
     }
    ],
    "lat": 27.472711,
@@ -6361,6 +6445,48 @@
    "lon": -83.589676
   },
   {
+   "id": "8517075",
+   "name": "RICHARD MILLER TRUCKING",
+   "address": "14194 S US HWY 19",
+   "city": "PERRY",
+   "county": "TAYLOR",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267791.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C71684 - TASK # 5 - FIELDWORK NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267790.1"
+    }
+   ],
+   "lat": 29.920988,
+   "lon": -83.436745
+  },
+  {
+   "id": "9811918",
+   "name": "SUNNY SEALANDING",
+   "address": "2281 US 98 W",
+   "city": "PERRY",
+   "county": "TAYLOR",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267473.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C70EC9 - TASK # 4 - FIELD NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267472.1"
+    }
+   ],
+   "lat": 30.104175,
+   "lon": -83.609207
+  },
+  {
    "id": "8517150",
    "name": "KWIK STOP-KAREN'S",
    "address": "730 E MAIN ST",
@@ -6401,6 +6527,48 @@
    ],
    "lat": 30.022776,
    "lon": -82.340038
+  },
+  {
+   "id": "8517673",
+   "name": "7-ELEVEN STORE #40463",
+   "address": "1798 W INTL SPDWY BLVD",
+   "city": "DAYTONA BEACH",
+   "county": "VOLUSIA",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267517.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C75ADE - TASK # 2 - FIELD NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267516.1"
+    }
+   ],
+   "lat": 29.193476,
+   "lon": -81.066597
+  },
+  {
+   "id": "9800034",
+   "name": "BISCUIT EXPRESS INC",
+   "address": "955 INTL SPEEDWAY BLVD",
+   "city": "DAYTONA BEACH",
+   "county": "VOLUSIA",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267435.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C74BBC - TASK # 3 - FIELD WORK NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267436.1"
+    }
+   ],
+   "lat": 29.203683,
+   "lon": -81.038097
   },
   {
    "id": "8517297",
@@ -6487,6 +6655,27 @@
    "lon": -81.027348
   },
   {
+   "id": "9811271",
+   "name": "FORMER MAIN STREET 66 GAS STATION",
+   "address": "216 MAIN ST",
+   "city": "DAYTONA BEACH",
+   "county": "VOLUSIA",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267063.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C73197 - TASK # 6 - FIELDWORK NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267064.1"
+    }
+   ],
+   "lat": 29.224822,
+   "lon": -81.012986
+  },
+  {
    "id": "8517403",
    "name": "GRANADA SHELL",
    "address": "201 W GRANADA BLVD",
@@ -6529,6 +6718,27 @@
    "lon": -81.309309
   },
   {
+   "id": "9102815",
+   "name": "JOHNSON SERVICE CENTER",
+   "address": "258 MARTIN LUTHER KING AVE",
+   "city": "DAYTONA BEACH",
+   "county": "VOLUSIA",
+   "documents": [
+    {
+     "date": "2026-12-02",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267360.1"
+    },
+    {
+     "date": "2026-12-02",
+     "subject": "C755C7 - TASK # 3 - FIELD NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267359.1"
+    }
+   ],
+   "lat": 29.204747,
+   "lon": -81.0267
+  },
+  {
    "id": "8731873",
    "name": "MASTER CRAFT PLUMBING CONTRACTORS INC",
    "address": "787 BRENTWOOD DR",
@@ -6548,6 +6758,22 @@
    ],
    "lat": 29.222854,
    "lon": -81.046524
+  },
+  {
+   "id": "8731561",
+   "name": "SUNSHINE FOOD MART #205",
+   "address": "607 N RIDGEWOOD AVE",
+   "city": "EDGEWATER",
+   "county": "VOLUSIA",
+   "documents": [
+    {
+     "date": "2026-11-30",
+     "subject": "FIELD NOTIFICATION",
+     "link": "https://prodenv.dep.state.fl.us/DepStaging/api/dms/11.5267766.1"
+    }
+   ],
+   "lat": 29.003727,
+   "lon": -80.913323
   },
   {
    "id": "8517300",
