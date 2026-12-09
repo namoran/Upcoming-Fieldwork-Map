@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Fetch recent FDEP field work notifications and write docs/data/fieldwork.json.
 
-The FDEP search is a form POST plus a cookie-backed CSV export, so this cannot
-run in a browser — it runs on a schedule in GitHub Actions and commits the
+FDEP migrated its Electronic Document Management System (EDMS) from OCULUS /
+DepNexus to a Laserfiche Cloud Public Portal (repo r-dbdcc2bc) in December 2026.
+Because the portal's search endpoint is session-cookie-backed and does not send
+CORS headers, this script runs on a schedule in GitHub Actions and commits the
 result, which the static map then reads.
 
 A note on dates: a field work notification's "document date" is the day the
@@ -17,25 +19,28 @@ Usage:
     python3 fetch_fieldwork.py --from 2026-01-01 --to 2026-02-01
 """
 import argparse
-import csv
 import datetime as dt
-import io
 import json
+import pathlib
 import sys
 import time
-import urllib.parse
 
 import requests
 
-SEARCH_URL = "https://prodenv.dep.state.fl.us/DepNexus/public/electronic-documents"
-EXPORT_URL = ("https://prodenv.dep.state.fl.us/DepNexus/public/"
-              "export!exportElectronicDocuments?wildCardMatch=true")
+PORTAL_ORIGIN = "https://portal.laserfiche.com"
+PORTAL_BASE = PORTAL_ORIGIN + "/Portal"
+PORTAL_REPO = "r-dbdcc2bc"
+PORTAL_SEARCH_PAGE = "%s/Search.aspx?repo=%s" % (PORTAL_BASE, PORTAL_REPO)
+PORTAL_SEARCH_API = "%s/SearchService.aspx/GetSearchListing" % PORTAL_BASE
+PORTAL_DOC_URL = "%s/DocView.aspx?id=%%s&repo=%s" % (PORTAL_BASE, PORTAL_REPO)
+
 DWM_LAYER = "https://ca.dep.state.fl.us/arcgis/rest/services/OpenData/DWM_STCM/MapServer/1/query"
 ERIC_LAYER = "https://ca.dep.state.fl.us/arcgis/rest/services/OpenData/CLEANUP_SP/MapServer/8/query"
 
-USER_AGENT = "fieldwork-map/1.0 (+https://github.com/namoran/Upcoming-Fieldwork-Map)"
+USER_AGENT = "fieldwork-map/1.1 (+https://github.com/namoran/Upcoming-Fieldwork-Map)"
+PAGE_SIZE = 100      # documents per Laserfiche GetSearchListing page
 BATCH = 100          # facility IDs per ArcGIS request
-PAUSE = 0.5          # seconds between ArcGIS requests, to stay polite
+PAUSE = 0.5          # seconds between paged/batched requests, to stay polite
 
 
 def parse_args():
@@ -48,61 +53,121 @@ def parse_args():
     return ap.parse_args()
 
 
+def _parse_listing_results(results):
+    """Normalize Laserfiche GetSearchListing result items into flat row dicts."""
+    rows = []
+    for item in results:
+        meta = {}
+        for field in item.get("metadata") or []:
+            name = field.get("name")
+            values = field.get("values") or []
+            if name and values:
+                meta[name] = str(values[0]).strip()
+
+        entry_id = item.get("entryId")
+        subject = meta.get("Document Subject") or (item.get("name") or "").strip()
+        rows.append({
+            "entry_id": entry_id,
+            "facility_id": meta.get("Facility Site ID", ""),
+            "county": meta.get("County", "").upper(),
+            "document_date": meta.get("Document Date", ""),
+            "subject": subject,
+            "link": PORTAL_DOC_URL % entry_id if entry_id else "",
+        })
+    return rows
+
+
 def search(session, date_from, date_to):
-    """Run the DepNexus search, then pull its CSV export.
+    """Query FDEP's Laserfiche Public Portal for Field Work Notifications."""
+    # Establish PublicPortalSession and Cloudflare cookies before calling the API.
+    init = session.get(PORTAL_SEARCH_PAGE, timeout=60)
+    init.raise_for_status()
 
-    Returns [] for an empty result set. That case needs handling: the export
-    endpoint does not return an empty CSV, it blows up with a Java stack trace
-    and an HTML error page, so we have to notice the empty search result first.
-    """
-    payload = {
-        "__checkbox_electronicDocument.airDivision": "true",
-        "__checkbox_electronicDocument.waterDivision": "true",
-        "__checkbox_electronicDocument.wasteDivision": "true",
-        "electronicDocument.documentType": "FIELD WORK NOTIFICATION",
-        "electronicDocument.dateFrom": date_from.strftime("%m/%d/%Y"),
-        "electronicDocument.dateTo": date_to.strftime("%m/%d/%Y"),
-        "electronicDocument.dateReceivedFrom": "",
-        "electronicDocument.dateReceivedTo": "",
-        "electronicDocument.subject": "",
-        "electronicDocument.facilityId": "",
-        "electronicDocument.permitId": "",
-        "electronicDocument.facilityDistrict": "",
-        "electronicDocument.facilityCounty": "",
-        "newSearch": "Yes",
-        "electronicDocument.sortCriteria": "",
+    search_syn = (
+        '{[]:[Document Type]="FIELD WORK NOTIFICATION"} & '
+        '{[]:[Document Date]>="%s", <="%s"}'
+        % (date_from.strftime("%m/%d/%Y"), date_to.strftime("%m/%d/%Y"))
+    )
+    headers = {
+        "Accept": "application/json, text/plain, */*",
+        "Content-Type": "application/json",
+        "Origin": PORTAL_ORIGIN,
+        "Referer": PORTAL_SEARCH_PAGE,
     }
-    resp = session.post(SEARCH_URL, data=payload, timeout=90)
-    resp.raise_for_status()
-    if "no documents that meet your criteria" in resp.text.lower():
-        return []
 
-    export = session.get(EXPORT_URL, timeout=120)
-    export.raise_for_status()
-    if "csv" not in export.headers.get("content-type", "") and not export.text.startswith("FACILITY"):
-        raise SystemExit(
-            "FDEP returned something that isn't the CSV export (got %s, %d bytes).\n"
-            "The DepNexus form or export URL probably changed - fix search() in fetch_fieldwork.py."
-            % (export.headers.get("content-type"), len(export.text))
-        )
+    rows = []
+    seen_entries = set()
+    search_uuid = None
+    hit_count = None
+    start_idx = 0
 
-    rows = list(csv.reader(io.StringIO(export.text)))
-    if not rows:
-        raise SystemExit("FDEP returned an empty CSV")
-    header = rows[0]
-    return [dict(zip(header, r)) for r in rows[1:] if len(r) == len(header)]
+    while True:
+        payload = {
+            "repoName": PORTAL_REPO,
+            "searchSyn": search_syn,
+            "searchUuid": search_uuid,
+            "sortColumn": "",
+            "sortOrder": 2,
+            "startIdx": start_idx,
+            "endIdx": start_idx + PAGE_SIZE if hit_count is None else min(start_idx + PAGE_SIZE, hit_count),
+            "getNewListing": search_uuid is None,
+            "displayInGridView": False,
+        }
+        resp = session.post(PORTAL_SEARCH_API, json=payload, headers=headers, timeout=120)
+        resp.raise_for_status()
+
+        try:
+            body = resp.json()
+        except ValueError:
+            raise SystemExit(
+                "Laserfiche returned non-JSON response (%s, %d bytes).\n"
+                "Check search() in fetch_fieldwork.py."
+                % (resp.headers.get("content-type"), len(resp.text))
+            )
+
+        data = body.get("data") or {}
+        if data.get("failed"):
+            raise SystemExit("Laserfiche search failed: %s" % (data.get("errMsg") or "unknown error"))
+
+        if hit_count is None:
+            hit_count = int(data.get("hitCount") or 0)
+            search_uuid = data.get("searchUUID")
+            if hit_count == 0:
+                return []
+
+        batch = data.get("results") or []
+        if not batch:
+            break
+
+        for row in _parse_listing_results(batch):
+            eid = row["entry_id"]
+            if eid is not None:
+                if eid in seen_entries:
+                    continue
+                seen_entries.add(eid)
+            rows.append(row)
+
+        start_idx += len(batch)
+        if start_idx >= hit_count:
+            break
+        time.sleep(PAUSE)
+
+    return rows
 
 
 def iso_date(value):
-    """FDEP writes dates as MM-DD-YYYY."""
-    try:
-        return dt.datetime.strptime(value.strip(), "%m-%d-%Y").date().isoformat()
-    except (ValueError, AttributeError):
-        return value.strip()
+    """FDEP writes dates as MM-DD-YYYY (or MM/DD/YYYY in some portal fields)."""
+    raw = (value or "").strip()
+    for fmt in ("%m-%d-%Y", "%m/%d/%Y", "%Y-%m-%d"):
+        try:
+            return dt.datetime.strptime(raw, fmt).date().isoformat()
+        except ValueError:
+            continue
+    return raw
 
 
 def collect_documents(rows):
-    """Group documents per facility, dropping the per-document file noise.
+    """Group documents per facility, dropping repeated attachment noise.
 
     FDEP attaches the same notice several times (one file per attachment), so
     the same subject+date shows up repeatedly. Collapse those into one entry and
@@ -110,21 +175,24 @@ def collect_documents(rows):
     """
     facilities = {}
     for row in rows:
-        fid = row.get("FACILITY/SITE ID", "").strip()
+        fid = (row.get("facility_id") or "").strip()
         if not fid:
             continue
         fac = facilities.setdefault(fid, {
             "id": fid,
-            "name": row.get("FACILITY/SITE NAME", "").strip(),
-            "address": row.get("FACILITY/SITE ADDRESS", "").strip(),
-            "city": row.get("CITY", "").strip(),
-            "county": row.get("COUNTY", "").strip(),
+            "name": "",
+            "address": "",
+            "city": "",
+            "county": (row.get("county") or "").strip().upper(),
             "documents": [],
         })
+        if not fac["county"] and row.get("county"):
+            fac["county"] = row["county"].strip().upper()
+
         doc = {
-            "date": iso_date(row.get("DOCUMENT DATE", "")),
-            "subject": row.get("SUBJECT", "").strip(),
-            "link": row.get("FILE PATH", "").strip(),
+            "date": iso_date(row.get("document_date", "")),
+            "subject": (row.get("subject") or "").strip(),
+            "link": (row.get("link") or "").strip(),
         }
         seen = {(d["date"], d["subject"]): d for d in fac["documents"]}
         existing = seen.get((doc["date"], doc["subject"]))
@@ -137,16 +205,24 @@ def collect_documents(rows):
     return facilities
 
 
-def look_up_coordinates(session, ids):
-    """Batch geocode facility IDs. ERIC-* ids live in a different layer."""
+def look_up_facilities(session, ids):
+    """Batch geocode facility IDs and fetch name/address/city/county from ArcGIS.
+
+    Laserfiche document metadata no longer includes facility name, street address,
+    or city, so we enrich each facility from the same ArcGIS layers already used
+    for coordinates (STCM for numeric IDs, ERIC for ERIC-* IDs).
+    """
     numeric = [i for i in ids if i.isdigit()]
     eric = [i for i in ids if not i.isdigit()]
     found = {}
 
-    def query(url, where, key):
+    def clean(value):
+        return str(value).strip() if value is not None else ""
+
+    def query(url, where, key, out_fields, map_attrs):
         resp = session.get(url, params={
             "where": where,
-            "outFields": key,
+            "outFields": out_fields,
             "returnGeometry": "true",
             "outSR": "4326",
             "f": "json",
@@ -157,19 +233,45 @@ def look_up_coordinates(session, ids):
             raise SystemExit("ArcGIS error: %s" % body["error"])
         for feature in body.get("features", []):
             geom = feature.get("geometry") or {}
-            if "x" in geom and "y" in geom:
-                found[str(feature["attributes"][key])] = (round(geom["y"], 6), round(geom["x"], 6))
+            attrs = feature.get("attributes") or {}
+            if "x" in geom and "y" in geom and attrs.get(key) is not None:
+                info = map_attrs(attrs)
+                info["lat"] = round(geom["y"], 6)
+                info["lon"] = round(geom["x"], 6)
+                found[str(attrs[key])] = info
         time.sleep(PAUSE)
 
     for start in range(0, len(numeric), BATCH):
         chunk = numeric[start:start + BATCH]
-        query(DWM_LAYER, "FACILITY_ID IN (%s)" % ",".join(chunk), "FACILITY_ID")
+        query(
+            DWM_LAYER,
+            "FACILITY_ID IN (%s)" % ",".join(chunk),
+            "FACILITY_ID",
+            "FACILITY_ID,FACILITY_NAME,ADDRESS1,CITY,COUNTY",
+            lambda a: {
+                "name": clean(a.get("FACILITY_NAME")),
+                "address": clean(a.get("ADDRESS1")),
+                "city": clean(a.get("CITY")),
+                "county": clean(a.get("COUNTY")).upper(),
+            },
+        )
         print("  geocoded %d/%d" % (min(start + BATCH, len(numeric)), len(numeric)))
 
     for start in range(0, len(eric), BATCH):
         chunk = eric[start:start + BATCH]
         quoted = ",".join("'%s'" % i.replace("'", "''") for i in chunk)
-        query(ERIC_LAYER, "ERIC_ID IN (%s)" % quoted, "ERIC_ID")
+        query(
+            ERIC_LAYER,
+            "ERIC_ID IN (%s)" % quoted,
+            "ERIC_ID",
+            "ERIC_ID,SITE_NAME,SOURCE_FACILITY_NAME,ADDRESS,CITY,COUNTY_NAME",
+            lambda a: {
+                "name": clean(a.get("SITE_NAME")) or clean(a.get("SOURCE_FACILITY_NAME")),
+                "address": clean(a.get("ADDRESS")),
+                "city": clean(a.get("CITY")),
+                "county": clean(a.get("COUNTY_NAME")).upper(),
+            },
+        )
         print("  geocoded %d/%d (ERIC)" % (min(start + BATCH, len(eric)), len(eric)))
 
     return found
@@ -192,12 +294,17 @@ def main():
     facilities = collect_documents(rows)
     print("  %d facilities" % len(facilities))
 
-    coords = look_up_coordinates(session, list(facilities)) if facilities else {}
+    info_by_id = look_up_facilities(session, list(facilities)) if facilities else {}
     placed, missing = [], []
     for fac in facilities.values():
-        point = coords.get(fac["id"])
-        if point:
-            fac["lat"], fac["lon"] = point
+        info = info_by_id.get(fac["id"])
+        if info:
+            fac["name"] = info["name"] or fac["name"]
+            fac["address"] = info["address"] or fac["address"]
+            fac["city"] = info["city"] or fac["city"]
+            fac["county"] = info["county"] or fac["county"]
+            fac["lat"] = info["lat"]
+            fac["lon"] = info["lon"]
             placed.append(fac)
         else:
             missing.append(fac)
@@ -217,7 +324,7 @@ def main():
         "facilities": placed,
     }
 
-    out = __import__("pathlib").Path(args.out)
+    out = pathlib.Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(payload, indent=1) + "\n")
     print("wrote %s: %d facilities, %d documents, %d without coordinates"
