@@ -1,8 +1,8 @@
 name: Update fieldwork data
 
-# FDEP's search is a form POST backed by a session cookie, and the CSV export
-# sends no CORS headers, so a browser cannot call it. This workflow runs the
-# fetcher on a schedule and commits the result, which the static map reads.
+# FDEP's Laserfiche Public Portal search is cookie-backed and sends no CORS
+# headers, so a browser cannot call it. This workflow runs the fetcher on a
+# schedule and commits the result, which the static map reads.
 #
 # Daily, because notices are filed continuously and the map looks stale quickly.
 # Run it by hand from the Actions tab to widen the window.
@@ -28,9 +28,9 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
           cache: pip
