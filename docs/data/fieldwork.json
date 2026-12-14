@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-13T01:12:33+00:00",
+ "generated": "2026-12-14T00:57:15+00:00",
  "window": {
-  "from": "2026-11-29",
-  "to": "2026-12-13"
+  "from": "2026-11-30",
+  "to": "2026-12-14"
  },
- "facility_count": 349,
- "document_count": 693,
+ "facility_count": 351,
+ "document_count": 697,
  "missing_coordinates": 0,
  "by_county": {
   "DUVAL": 46,
   "PINELLAS": 24,
   "ORANGE": 21,
   "HILLSBOROUGH": 19,
+  "LEON": 16,
   "BAY": 15,
-  "LEON": 15,
   "BROWARD": 13,
   "PALM BEACH": 11,
   "VOLUSIA": 11,
+  "ESCAMBIA": 10,
   "GADSDEN": 10,
   "PASCO": 10,
-  "ESCAMBIA": 9,
   "JEFFERSON": 9,
   "POLK": 9,
   "MARION": 8,
@@ -2574,6 +2574,27 @@
    "lon": -87.274905
   },
   {
+   "id": "8942861",
+   "name": "WENDALL EICHER",
+   "address": "4570 EICHER RD",
+   "city": "WALNUT HILL",
+   "county": "ESCAMBIA",
+   "documents": [
+    {
+     "date": "2026-12-13",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18238174&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-13",
+     "subject": "C82022 - TASK # 2 - FWN-FACID_178942861-PO_C82022-TK2",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18238175&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 30.827185,
+   "lon": -87.480498
+  },
+  {
    "id": "9201381",
    "name": "TRADER BILL",
    "address": "108 N STATE ST",
@@ -4290,6 +4311,27 @@
    ],
    "lat": 30.420106,
    "lon": -84.302023
+  },
+  {
+   "id": "9101471",
+   "name": "FORBES GARAGE",
+   "address": "825 RAILROAD AVE",
+   "city": "TALLAHASSEE",
+   "county": "LEON",
+   "documents": [
+    {
+     "date": "2026-12-13",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18238162&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-13",
+     "subject": "C7C904 - TASK # 3 - FWN-FACID_379101471-PO_C7C904-TK3",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18238163&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 30.434892,
+   "lon": -84.289342
   },
   {
    "id": "8510279",
