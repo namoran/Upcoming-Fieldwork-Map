@@ -1,46 +1,47 @@
 {
- "generated": "2026-12-17T15:50:04+00:00",
+ "generated": "2026-12-18T15:47:11+00:00",
  "window": {
-  "from": "2026-12-03",
-  "to": "2026-12-17"
+  "from": "2026-12-04",
+  "to": "2026-12-18"
  },
- "facility_count": 295,
- "document_count": 563,
+ "facility_count": 293,
+ "document_count": 552,
  "missing_coordinates": 0,
  "by_county": {
-  "DUVAL": 48,
-  "ORANGE": 17,
-  "PINELLAS": 16,
-  "LEON": 14,
+  "DUVAL": 44,
+  "PINELLAS": 19,
+  "ORANGE": 18,
   "HILLSBOROUGH": 13,
-  "BAY": 10,
-  "BROWARD": 9,
-  "ALACHUA": 8,
-  "JEFFERSON": 8,
-  "LEE": 8,
-  "PALM BEACH": 8,
-  "POLK": 8,
-  "BREVARD": 7,
-  "GADSDEN": 7,
+  "LEON": 12,
+  "BAY": 11,
+  "BREVARD": 10,
+  "BROWARD": 10,
+  "POLK": 9,
   "JACKSON": 7,
+  "LEE": 7,
+  "MANATEE": 7,
   "MARION": 7,
   "PASCO": 7,
   "VOLUSIA": 7,
-  "HERNANDO": 6,
-  "MANATEE": 6,
-  "TAYLOR": 6,
+  "ALACHUA": 6,
+  "GADSDEN": 6,
+  "JEFFERSON": 6,
+  "PALM BEACH": 6,
+  "HERNANDO": 5,
   "CLAY": 4,
   "COLLIER": 4,
   "COLUMBIA": 4,
   "ESCAMBIA": 4,
+  "MONROE": 4,
+  "SEMINOLE": 4,
+  "TAYLOR": 4,
   "LAKE": 3,
   "LEVY": 3,
-  "MONROE": 3,
   "SANTA ROSA": 3,
   "SARASOTA": 3,
-  "SEMINOLE": 3,
   "ST. JOHNS": 3,
   "BAKER": 2,
+  "CHARLOTTE": 2,
   "DESOTO": 2,
   "HIGHLANDS": 2,
   "HOLMES": 2,
@@ -49,13 +50,12 @@
   "MIAMI-DADE": 2,
   "NASSAU": 2,
   "ST. LUCIE": 2,
+  "SUMTER": 2,
   "CALHOUN": 1,
-  "CHARLOTTE": 1,
   "CITRUS": 1,
-  "FLAGLER": 1,
   "FRANKLIN": 1,
-  "GULF": 1,
-  "HAMILTON": 1,
+  "HENDRY": 1,
+  "MADISON": 1,
   "OKALOOSA": 1,
   "OKEECHOBEE": 1,
   "OSCEOLA": 1,
@@ -149,27 +149,6 @@
    "lon": -82.087384
   },
   {
-   "id": "8500199",
-   "name": "CIRCLE K #2721313",
-   "address": "4221 NW 16TH BLVD",
-   "city": "GAINESVILLE",
-   "county": "ALACHUA",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217242&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C7D1A0 - TASK # 4 - Field Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217198&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 29.673529,
-   "lon": -82.388773
-  },
-  {
    "id": "8500004",
    "name": "ODYSSEY (III) DP XVI LLC",
    "address": "3310 SW 35TH BLVD",
@@ -189,27 +168,6 @@
    ],
    "lat": 29.623253,
    "lon": -82.375844
-  },
-  {
-   "id": "8500139",
-   "name": "SHELL WALDO #883",
-   "address": "20 NE WALDO RD",
-   "city": "GAINESVILLE",
-   "county": "ALACHUA",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18218316&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "Field event notification - FIELDWORK NOTIFICATION ONLY",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18218314&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 29.652407,
-   "lon": -82.311499
   },
   {
    "id": "8500220",
@@ -438,6 +396,22 @@
    "lon": -85.62785
   },
   {
+   "id": "8626357",
+   "name": "HOP N POP #6",
+   "address": "1724 THOMAS DR",
+   "city": "PANAMA CITY BEACH",
+   "county": "BAY",
+   "documents": [
+    {
+     "date": "2026-12-08",
+     "subject": "Field Work Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18257139&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 30.167522,
+   "lon": -85.757788
+  },
+  {
    "id": "8627240",
    "name": "MAGIC MART#2  PETRO #180",
    "address": "1824 TENNESSEE AVE",
@@ -478,6 +452,27 @@
    ],
    "lat": 30.175198,
    "lon": -85.608079
+  },
+  {
+   "id": "8500824",
+   "name": "7-ELEVEN FOOD STORE #25181",
+   "address": "947 DIXON BLVD",
+   "city": "COCOA",
+   "county": "BREVARD",
+   "documents": [
+    {
+     "date": "2026-12-17",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18260166&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-17",
+     "subject": "C80AAA - TASK # 2 - Field Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18260168&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 28.373684,
+   "lon": -80.74229
   },
   {
    "id": "8622795",
@@ -585,6 +580,48 @@
    "lon": -80.742489
   },
   {
+   "id": "8518459",
+   "name": "SUNSHINE FOOD MART #167",
+   "address": "4600 W KING ST",
+   "city": "COCOA",
+   "county": "BREVARD",
+   "documents": [
+    {
+     "date": "2026-12-17",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18257162&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-17",
+     "subject": "C832BB - TASK # 2 - Field Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18257163&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 28.360245,
+   "lon": -80.797491
+  },
+  {
+   "id": "8501344",
+   "name": "SUNSHINE FOOD MART #357",
+   "address": "1210 MALABAR RD SE",
+   "city": "PALM BAY",
+   "county": "BREVARD",
+   "documents": [
+    {
+     "date": "2026-12-17",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18257198&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-17",
+     "subject": "C66CCB - TASK # 4 - Fieldwork Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18257201&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 27.998219,
+   "lon": -80.625826
+  },
+  {
    "id": "8842106",
    "name": "SUNSHINE FOOD MART #8",
    "address": "3580 CHENEY HWY",
@@ -675,27 +712,6 @@
    "lon": -80.143447
   },
   {
-   "id": "9807841",
-   "name": "MARATHON-SHERIDAN #605",
-   "address": "2547 SHERIDAN ST",
-   "city": "HOLLYWOOD",
-   "county": "BROWARD",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217265&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "Field Notification - FIELDWORK NOTIFICATION ONLY",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217247&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 26.0336,
-   "lon": -80.159092
-  },
-  {
    "id": "8628083",
    "name": "MPLX TERMINAL LLC-SPANGLER TERMINAL",
    "address": "909 SE 24TH ST",
@@ -741,6 +757,38 @@
    ],
    "lat": 26.215388,
    "lon": -80.235954
+  },
+  {
+   "id": "8942977",
+   "name": "PORT EVERGLADES ADMINISTRATION BUILDING",
+   "address": "1850 ELLER DR",
+   "city": "FORT LAUDERDALE",
+   "county": "BROWARD",
+   "documents": [
+    {
+     "date": "2026-12-17",
+     "subject": "Field Events Notification - January 2027, Port Everglades Common Area, Pier 1 (SA23) & Pier 2 (SA19)",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18257787&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 26.081946,
+   "lon": -80.12037
+  },
+  {
+   "id": "8502374",
+   "name": "STIRLING U-GAS",
+   "address": "6391 STIRLING RD",
+   "city": "DAVIE",
+   "county": "BROWARD",
+   "documents": [
+    {
+     "date": "2026-12-17",
+     "subject": "FIELD NOTIFICATION (PO C7B2AE TASK 8)",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18257582&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 26.046414,
+   "lon": -80.231078
   },
   {
    "id": "9045763",
@@ -820,6 +868,22 @@
    ],
    "lat": 30.445435,
    "lon": -85.045558
+  },
+  {
+   "id": "9804044",
+   "name": "7-ELEVEN STORE #35032",
+   "address": "5800 DUNCAN RD",
+   "city": "PUNTA GORDA",
+   "county": "CHARLOTTE",
+   "documents": [
+    {
+     "date": "2026-12-08",
+     "subject": "Field Work Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18260039&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 26.945409,
+   "lon": -82.003917
   },
   {
    "id": "8502999",
@@ -1216,6 +1280,27 @@
    "lon": -81.680784
   },
   {
+   "id": "8731857",
+   "name": "C ENTERPRISES INC",
+   "address": "1268 W CHURCH ST",
+   "city": "JACKSONVILLE",
+   "county": "DUVAL",
+   "documents": [
+    {
+     "date": "2026-12-18",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18261043&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-18",
+     "subject": "C7B85E - TASK # 3 - C Enterprises Predrill Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18261045&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 30.333335,
+   "lon": -81.675646
+  },
+  {
    "id": "8942966",
    "name": "C&C BULK LIQUID TRANSFER",
    "address": "401 BRYAN ST",
@@ -1274,64 +1359,6 @@
    "lon": -81.730931
   },
   {
-   "id": "8521319",
-   "name": "CIRCLE K #2721210",
-   "address": "1031 BEACH BLVD",
-   "city": "JACKSONVILLE BEACH",
-   "county": "DUVAL",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "FW_ Circle K #2721210 Field Work Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18227009&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 30.288506,
-   "lon": -81.40005
-  },
-  {
-   "id": "8840710",
-   "name": "CIRCLE K #2721246",
-   "address": "10500 PHILIPS HWY",
-   "city": "JACKSONVILLE",
-   "county": "DUVAL",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217225&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "Circle K #2721246 Field Activities Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18228173&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C7FACB - TASK # 2 - Field Activities Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217222&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 30.177783,
-   "lon": -81.551802
-  },
-  {
-   "id": "8507121",
-   "name": "CIRCLE K #2726076",
-   "address": "2733 STARRATT RD",
-   "city": "JACKSONVILLE",
-   "county": "DUVAL",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "RE_ Circle K #2726076 Field Activities Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18228206&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 30.503793,
-   "lon": -81.577606
-  },
-  {
    "id": "8943991",
    "name": "CIRCLE K BOWDEN",
    "address": "5711 BOWDEN RD #1",
@@ -1356,32 +1383,6 @@
    ],
    "lat": 30.2653,
    "lon": -81.607321
-  },
-  {
-   "id": "8506756",
-   "name": "COASTAL MART #486",
-   "address": "945 N EDGEWOOD AVE",
-   "city": "JACKSONVILLE",
-   "county": "DUVAL",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217174&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "Fieldwork Notification for FDEP Site Coastal Mart #486 - FAC ID 16_8506756 - PO# C8175C - Task 2 Groundwater Sampling",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18227928&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C8175C - TASK # 2 - Fieldwork Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217202&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 30.336311,
-   "lon": -81.730795
   },
   {
    "id": "8942963",
@@ -1452,16 +1453,6 @@
      "date": "2026-12-10",
      "subject": "C6EC09 - TASK # 4 - Revised Field Work Notification",
      "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18227848&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217194&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C6EC09 - TASK # 4 - Field Work Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217208&repo=r-dbdcc2bc"
     }
    ],
    "lat": 30.270685,
@@ -1482,27 +1473,6 @@
    ],
    "lat": 30.321515,
    "lon": -81.705826
-  },
-  {
-   "id": "8629618",
-   "name": "EXXON R/S 40287",
-   "address": "8325 BAYMEADOWS RD",
-   "city": "JACKSONVILLE",
-   "county": "DUVAL",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217172&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C8178F - TASK # 2 - Field Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217179&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 30.221106,
-   "lon": -81.585359
   },
   {
    "id": "9814674",
@@ -1637,6 +1607,27 @@
    "lon": -81.509745
   },
   {
+   "id": "8507243",
+   "name": "GIANT #370",
+   "address": "5125 BEACH BLVD",
+   "city": "JACKSONVILLE",
+   "county": "DUVAL",
+   "documents": [
+    {
+     "date": "2026-12-18",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18261443&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-18",
+     "subject": "C7D9E2 - TASK # 4 - Field Work Notice",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18261444&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 30.296457,
+   "lon": -81.613447
+  },
+  {
    "id": "8506653",
    "name": "GIANT #371",
    "address": "6845 ARLINGTON EXPY",
@@ -1690,6 +1681,11 @@
    "city": "JACKSONVILLE",
    "county": "DUVAL",
    "documents": [
+    {
+     "date": "2026-12-17",
+     "subject": "Field Activity Notification - J&G Jax_ LLC (2)",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18259965&repo=r-dbdcc2bc"
+    },
     {
      "date": "2026-12-07",
      "subject": "Field Activity Notification - J&G Jax_ LLC",
@@ -1771,6 +1767,22 @@
    ],
    "lat": 30.222827,
    "lon": -81.589215
+  },
+  {
+   "id": "8507116",
+   "name": "MJ FOOD MART",
+   "address": "9071 W BEAVER ST",
+   "city": "JACKSONVILLE",
+   "county": "DUVAL",
+   "documents": [
+    {
+     "date": "2026-12-17",
+     "subject": "Site Assessment Initiation Letter - MJ Food Mart - Fac_ Id_ No_ 16_8507116",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18259976&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 30.319173,
+   "lon": -81.806318
   },
   {
    "id": "8506948",
@@ -1873,22 +1885,6 @@
    "lon": -81.578051
   },
   {
-   "id": "8507164",
-   "name": "SNACK & GAS #6",
-   "address": "8715 LEM TURNER RD",
-   "city": "JACKSONVILLE",
-   "county": "DUVAL",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "RE_ 168507164 SNACK AND GAS #6 - Field Notification - PSI # 06632238  GWS & O & M  12_16 & 12_ 17",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18226943&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 30.399794,
-   "lon": -81.683438
-  },
-  {
    "id": "8507684",
    "name": "SNACK & GAS #7",
    "address": "9121 ATLANTIC BLVD",
@@ -1934,32 +1930,6 @@
    ],
    "lat": 30.327925,
    "lon": -81.705351
-  },
-  {
-   "id": "8507506",
-   "name": "STONEYS FOOD STORES",
-   "address": "2637 W BEAVER ST",
-   "city": "JACKSONVILLE",
-   "county": "DUVAL",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "Stoneys Food Store Field Activities Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18228154&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217246&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C761AE - TASK # 4 - Field Activities Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217177&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 30.331217,
-   "lon": -81.709797
   },
   {
    "id": "8506970",
@@ -2235,27 +2205,6 @@
    "lon": -87.480498
   },
   {
-   "id": "9201381",
-   "name": "TRADER BILL",
-   "address": "108 N STATE ST",
-   "city": "BUNNELL",
-   "county": "FLAGLER",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217187&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C7C07B - TASK # 2 - GWS Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217173&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 29.466445,
-   "lon": -81.258191
-  },
-  {
    "id": "8508306",
    "name": "LOCAL STORE INC",
    "address": "244 FRANKLIN BLVD",
@@ -2377,27 +2326,6 @@
    "lon": -84.569557
   },
   {
-   "id": "8508464",
-   "name": "SUNRISE FOOD MART 243",
-   "address": "502 W JEFFERSON ST",
-   "city": "QUINCY",
-   "county": "GADSDEN",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217259&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C6CE18 - TASK # 5 - Field Work Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217256&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 30.588448,
-   "lon": -84.583096
-  },
-  {
    "id": "8508342",
    "name": "TEXACO-CHATTAHOOCHEE",
    "address": "513 W WASHINGTON ST",
@@ -2419,41 +2347,20 @@
    "lon": -84.848432
   },
   {
-   "id": "8519857",
-   "name": "GULF CNTY SCHOOL BD-WEWAHITCHKA E S",
-   "address": "919 S SECOND ST",
-   "city": "WEWAHITCHKA",
-   "county": "GULF",
+   "id": "9800240",
+   "name": "Luna Fuels Hickpochee",
+   "address": "280 HICKPOCHEE AVE W",
+   "city": "LA BELLE",
+   "county": "HENDRY",
    "documents": [
     {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217186&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C82F16 - TASK # 2 - Field Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217190&repo=r-dbdcc2bc"
+     "date": "2026-12-10",
+     "subject": "Field Work Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18260315&repo=r-dbdcc2bc"
     }
    ],
-   "lat": 30.104457,
-   "lon": -85.1993
-  },
-  {
-   "id": "8521045",
-   "name": "ONE STOP 7",
-   "address": "1996 HAMILTON AVE",
-   "city": "JENNINGS",
-   "county": "HAMILTON",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PO-C6F40F-T6-FWN",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18230161&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 30.592534,
-   "lon": -83.121754
+   "lat": 26.761951,
+   "lon": -81.442814
   },
   {
    "id": "8520256",
@@ -2470,27 +2377,6 @@
    ],
    "lat": 28.549327,
    "lon": -82.421136
-  },
-  {
-   "id": "9400427",
-   "name": "FLAMMER FORD OF SPRINGHILL",
-   "address": "3335 COMMERCIAL WAY",
-   "city": "SPRING HILL",
-   "county": "HERNANDO",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217763&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C7398C - TASK # 3 - T3 Field Notification - Pre-drill Meeting",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217764&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 28.479796,
-   "lon": -82.610521
   },
   {
    "id": "9103580",
@@ -2529,16 +2415,6 @@
      "date": "2026-12-08",
      "subject": "C848AE - TASK # 2 - Notification",
      "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18220465&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217155&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C848AE - TASK # 2 - Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217193&repo=r-dbdcc2bc"
     }
    ],
    "lat": 28.532305,
@@ -2686,6 +2562,27 @@
    "lon": -82.50529
   },
   {
+   "id": "9401813",
+   "name": "FORMER FL BREWERY SITE",
+   "address": "1234 E 5TH AVE",
+   "city": "TAMPA",
+   "county": "HILLSBOROUGH",
+   "documents": [
+    {
+     "date": "2026-12-18",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18260761&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-18",
+     "subject": "C683B3 - TASK # 3 - Field Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18260762&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 27.959322,
+   "lon": -82.446442
+  },
+  {
    "id": "9045569",
    "name": "HARRIS CORP ROOFING & SHEET METAL INC",
    "address": "3702 W CHERRY ST",
@@ -2705,27 +2602,6 @@
    ],
    "lat": 27.961427,
    "lon": -82.503703
-  },
-  {
-   "id": "8627827",
-   "name": "HILLSBOROUGH CNTY SHERIFFS OFFICE (OP CTR)",
-   "address": "2102 E 8TH AVE",
-   "city": "TAMPA",
-   "county": "HILLSBOROUGH",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217214&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C6FB95 - TASK # 7 - Field Work Notification - Revised",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217197&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 27.961645,
-   "lon": -82.435176
   },
   {
    "id": "8508938",
@@ -3148,43 +3024,6 @@
    "lon": -85.218599
   },
   {
-   "id": "8520494",
-   "name": "CAPITAL CITY TRAVEL CTR INC",
-   "address": "2716 GAMBLE RD",
-   "city": "MONTICELLO",
-   "county": "JEFFERSON",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217758&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C82065 - TASK # 2 - Field Work Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217757&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 30.484664,
-   "lon": -84.024734
-  },
-  {
-   "id": "8509702",
-   "name": "CLARKS CHEVRON-FORMER",
-   "address": "250 S JEFFERSON ST",
-   "city": "MONTICELLO",
-   "county": "JEFFERSON",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "C83689 - TK2 GWS FWN",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18225014&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 30.544156,
-   "lon": -83.86999
-  },
-  {
    "id": "8944142",
    "name": "I-10 TRUCK WASH",
    "address": "2761 GAMBLE RD",
@@ -3454,27 +3293,6 @@
    "lon": -81.840791
   },
   {
-   "id": "9201632",
-   "name": "GOODYEAR HOUSE OF TIRES",
-   "address": "876 CAPE CORAL PKWY",
-   "city": "CAPE CORAL",
-   "county": "LEE",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217762&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C80334 - TASK # 1 - Field Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217765&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 26.562337,
-   "lon": -81.954255
-  },
-  {
    "id": "8626484",
    "name": "SALTY SAMS MARINA",
    "address": "2500 MAIN ST",
@@ -3591,27 +3409,6 @@
    "lon": -84.280309
   },
   {
-   "id": "8510408",
-   "name": "EXXON #4232",
-   "address": "2807 S MONROE ST",
-   "city": "TALLAHASSEE",
-   "county": "LEON",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217253&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C65C97 - TASK # 5 - Field Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217250&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 30.412248,
-   "lon": -84.2803
-  },
-  {
    "id": "8510370",
    "name": "FOOD MART-KIM'S",
    "address": "2203 LAKE BRADFORD RD",
@@ -3712,27 +3509,6 @@
    "lon": -84.302846
   },
   {
-   "id": "9100037",
-   "name": "ROBERT'S SERVICE CENTER",
-   "address": "ROBERTS AVE & MABRY ST",
-   "city": "TALLAHASSEE",
-   "county": "LEON",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217203&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C80E8B - TASK # 2 - Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217178&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 30.429225,
-   "lon": -84.330425
-  },
-  {
    "id": "8736670",
    "name": "SUNRISE FOOD MART 244",
    "address": "1703 MAHAN DR",
@@ -3764,6 +3540,11 @@
      "date": "2026-12-14",
      "subject": "PRP SUBMISSION CONFIRMATION",
      "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18239644&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-14",
+     "subject": "PO-C7C4DF-T1-FWN",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18259401&repo=r-dbdcc2bc"
     },
     {
      "date": "2026-12-14",
@@ -3859,6 +3640,27 @@
    "lon": -82.867678
   },
   {
+   "id": "8510674",
+   "name": "JIFFY FOOD STORE #317",
+   "address": "8267 E US HWY 90",
+   "city": "LEE",
+   "county": "MADISON",
+   "documents": [
+    {
+     "date": "2026-12-17",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18258700&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-17",
+     "subject": "C8205E - TASK # 2 - Field Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18258702&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 30.419793,
+   "lon": -83.298783
+  },
+  {
    "id": "8520816",
    "name": "6309 15th Street Holdings Inc",
    "address": "6309 15TH ST E",
@@ -3933,6 +3735,22 @@
    "lon": -82.568324
   },
   {
+   "id": "8623960",
+   "name": "Palmetto Texaco",
+   "address": "4503 US HWY 41 N",
+   "city": "PALMETTO",
+   "county": "MANATEE",
+   "documents": [
+    {
+     "date": "2026-12-16",
+     "subject": "FWN-Palmetto Texaco (a.k.a sunoco)-418623960-PO-C741EB (TK3 GWS-SA)-12.22.2026",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18261031&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 27.554734,
+   "lon": -82.559995
+  },
+  {
    "id": "8510926",
    "name": "QUICK MART",
    "address": "2927 CORTEZ RD W",
@@ -3968,22 +3786,6 @@
    ],
    "lat": 27.459036,
    "lon": -82.553228
-  },
-  {
-   "id": "8511083",
-   "name": "7-ELEVEN STORE #41800",
-   "address": "917 N PINE AVE",
-   "city": "OCALA",
-   "county": "MARION",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "C7B46B - TK3 Injection FWN",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18225571&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 29.196267,
-   "lon": -82.141212
   },
   {
    "id": "8511348",
@@ -4047,6 +3849,32 @@
    ],
    "lat": 29.025187,
    "lon": -82.156313
+  },
+  {
+   "id": "8518879",
+   "name": "LYNCH FUEL COMPANY LLC",
+   "address": "109 NE 9TH ST",
+   "city": "OCALA",
+   "county": "MARION",
+   "documents": [
+    {
+     "date": "2026-12-17",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18258323&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-17",
+     "subject": "C7C49C-Task 2- Field Work - GWS",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18258344&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-17",
+     "subject": "C7C49C - TASK # 2 - Field Work Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18258324&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 29.195951,
+   "lon": -82.135574
   },
   {
    "id": "8511013",
@@ -4238,6 +4066,27 @@
    "lon": -80.430375
   },
   {
+   "id": "9811414",
+   "name": "KEY WEST CITY-TRANSFER STATION",
+   "address": "161 TOPPINO INDUSTRIAL DR",
+   "city": "ROCKLAND KEY",
+   "county": "MONROE",
+   "documents": [
+    {
+     "date": "2026-12-17",
+     "subject": "Field Work Notification - Groundwater Sampling, January 2027",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18261274&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-17",
+     "subject": "Field Work Notification - Groundwater Sampling, January 2026",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18261202&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 24.593234,
+   "lon": -81.678514
+  },
+  {
    "id": "8511960",
    "name": "TEXACO STATION",
    "address": "500 TRUMAN AVE",
@@ -4420,6 +4269,22 @@
    ],
    "lat": 28.542172,
    "lon": -81.393431
+  },
+  {
+   "id": "8622598",
+   "name": "BULK STATION #911",
+   "address": "1251 38TH ST S",
+   "city": "ORLANDO",
+   "county": "ORANGE",
+   "documents": [
+    {
+     "date": "2026-12-15",
+     "subject": "PO-C84B32-T2-FWN",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18259456&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 28.50469,
+   "lon": -81.396274
   },
   {
    "id": "9201461",
@@ -4716,20 +4581,20 @@
    "lon": -81.415796
   },
   {
-   "id": "ERIC_10906",
-   "name": "BOCA ROYALE BOCA RATON EXEC HIDDEN VALLEY TLH-40 BOCA CC LLC",
-   "address": "7601 E COUNTRY CLUB BLVD",
-   "city": "Boca Raton",
+   "id": "9202836",
+   "name": "COASTAL 24 LAKE WORTH HAULING",
+   "address": "3601 BOUTWELL RD",
+   "city": "LAKE WORTH BEACH",
    "county": "PALM BEACH",
    "documents": [
     {
-     "date": "2026-12-03",
-     "subject": "FWN Soil Sampling - December 2026",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18218325&repo=r-dbdcc2bc"
+     "date": "2026-12-15",
+     "subject": "Field Work Notification_NAM Q3_GW Sampling (non-program)",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18257709&repo=r-dbdcc2bc"
     }
    ],
-   "lat": 26.419212,
-   "lon": -80.082313
+   "lat": 26.622685,
+   "lon": -80.075153
   },
   {
    "id": "8838098",
@@ -4751,27 +4616,6 @@
    ],
    "lat": 26.934416,
    "lon": -80.099467
-  },
-  {
-   "id": "8514354",
-   "name": "EXXON-LIGHTHOUSE",
-   "address": "9730 A1A",
-   "city": "PALM BEACH GARDENS",
-   "county": "PALM BEACH",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18212657&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C69A0E - TASK # 7 - Field Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18212658&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 26.819275,
-   "lon": -80.082994
   },
   {
    "id": "8630601",
@@ -4814,27 +4658,6 @@
    ],
    "lat": 26.952588,
    "lon": -80.085496
-  },
-  {
-   "id": "8514746",
-   "name": "MOBIL-LAKE PARK #460",
-   "address": "917 10TH ST",
-   "city": "LAKE PARK",
-   "county": "PALM BEACH",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217201&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C6B74C - TASK # 6 - Field Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217199&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 26.801349,
-   "lon": -80.072817
   },
   {
    "id": "8737092",
@@ -4975,6 +4798,11 @@
    "county": "PASCO",
    "documents": [
     {
+     "date": "2026-12-17",
+     "subject": "PO C6B3EA Task4 Sampling Notice",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18260394&repo=r-dbdcc2bc"
+    },
+    {
      "date": "2026-12-09",
      "subject": "PO C6B3EA Task4 OM Field Notice",
      "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18235334&repo=r-dbdcc2bc"
@@ -5026,6 +4854,27 @@
    "lon": -82.17977
   },
   {
+   "id": "8623817",
+   "name": "9TH STREET S SHELL",
+   "address": "900 22ND AVE S",
+   "city": "SAINT PETERSBURG",
+   "county": "PINELLAS",
+   "documents": [
+    {
+     "date": "2026-12-18",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18262062&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-18",
+     "subject": "C7C90B - TASK # 4 - Field Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18262063&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 27.748216,
+   "lon": -82.646749
+  },
+  {
    "id": "9100377",
    "name": "AVENTURA AT THE BAY",
    "address": "10300 4TH ST N",
@@ -5060,6 +4909,11 @@
     },
     {
      "date": "2026-12-14",
+     "subject": "PO-C68F52-T3-FWN",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18259418&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-14",
      "subject": "C7A40D - TASK # 3 - Field Notification",
      "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18240752&repo=r-dbdcc2bc"
     }
@@ -5087,6 +4941,22 @@
    ],
    "lat": 28.123227,
    "lon": -82.74048
+  },
+  {
+   "id": "8735197",
+   "name": "CIRCLE K #2709782",
+   "address": "3170 TAMPA RD",
+   "city": "OLDSMAR",
+   "county": "PINELLAS",
+   "documents": [
+    {
+     "date": "2026-12-07",
+     "subject": "Field Work Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18260306&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 28.049902,
+   "lon": -82.696302
   },
   {
    "id": "8515130",
@@ -5362,6 +5232,22 @@
    "lon": -82.638813
   },
   {
+   "id": "ERIC_9775",
+   "name": "WEST COMPANY",
+   "address": "5111 PARK STREET NORTH",
+   "city": "Saint Petersburg",
+   "county": "PINELLAS",
+   "documents": [
+    {
+     "date": "2026-12-09",
+     "subject": "Field Work Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18260310&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 27.818554,
+   "lon": -82.753668
+  },
+  {
    "id": "9063907",
    "name": "AL'S COIN LAUNDRIES INC",
    "address": "236 S 1ST ST",
@@ -5420,6 +5306,38 @@
    "lon": -81.980881
   },
   {
+   "id": "ERIC_18681",
+   "name": "Haines City Downtown Redevelopment Site",
+   "address": "North 4th Street",
+   "city": "Haines City",
+   "county": "POLK",
+   "documents": [
+    {
+     "date": "2026-12-15",
+     "subject": "Field Work Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18260321&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 28.107613,
+   "lon": -81.627703
+  },
+  {
+   "id": "ERIC_18645",
+   "name": "Johnson Property",
+   "address": "722 Pace Rd",
+   "city": "Auburndale",
+   "county": "POLK",
+   "documents": [
+    {
+     "date": "2026-12-14",
+     "subject": "Field Work Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18260318&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 28.136238,
+   "lon": -81.824093
+  },
+  {
    "id": "8623547",
    "name": "MOBIL-FORE #628",
    "address": "2100 W MEMORIAL BLVD",
@@ -5471,27 +5389,6 @@
    ],
    "lat": 28.038339,
    "lon": -81.990281
-  },
-  {
-   "id": "8623495",
-   "name": "SUNOCO 11",
-   "address": "1410 US HWY 17 S",
-   "city": "BARTOW",
-   "county": "POLK",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217221&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C81BD4 - TASK # 2 - Field notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217216&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 27.882227,
-   "lon": -81.828059
   },
   {
    "id": "8624250",
@@ -5668,6 +5565,27 @@
    "lon": -81.264254
   },
   {
+   "id": "8943690",
+   "name": "FIRESTONE #1977",
+   "address": "601 W 1ST ST",
+   "city": "SANFORD",
+   "county": "SEMINOLE",
+   "documents": [
+    {
+     "date": "2026-12-17",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18259716&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-17",
+     "subject": "C7467C - TASK # 2 - GWS Field Work Notice",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18259717&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 28.811419,
+   "lon": -81.273525
+  },
+  {
    "id": "8516727",
    "name": "TEXACO #025-290",
    "address": "2493 S FRENCH AVE",
@@ -5794,6 +5712,48 @@
    "lon": -80.341859
   },
   {
+   "id": "8516823",
+   "name": "PILOT #4556",
+   "address": "744 E SR 44",
+   "city": "WILDWOOD",
+   "county": "SUMTER",
+   "documents": [
+    {
+     "date": "2026-12-17",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18257260&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-17",
+     "subject": "C66C1F - TASK # 5 - Fieldwork Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18257261&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 28.873636,
+   "lon": -82.090186
+  },
+  {
+   "id": "8516849",
+   "name": "RACEWAY #946",
+   "address": "1200 S MAIN ST",
+   "city": "WILDWOOD",
+   "county": "SUMTER",
+   "documents": [
+    {
+     "date": "2026-12-17",
+     "subject": "PRP SUBMISSION CONFIRMATION",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18257291&repo=r-dbdcc2bc"
+    },
+    {
+     "date": "2026-12-17",
+     "subject": "C70EA7 - TASK # 4 - Fieldwork Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18257294&repo=r-dbdcc2bc"
+    }
+   ],
+   "lat": 28.839502,
+   "lon": -82.044889
+  },
+  {
    "id": "8516909",
    "name": "JOY FOOD STORE #409",
    "address": "404 ANDERSON AVE NE",
@@ -5899,43 +5859,6 @@
    "lon": -83.588849
   },
   {
-   "id": "8517075",
-   "name": "RICHARD MILLER TRUCKING",
-   "address": "14194 S US HWY 19",
-   "city": "PERRY",
-   "county": "TAYLOR",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217267&repo=r-dbdcc2bc"
-    },
-    {
-     "date": "2026-12-03",
-     "subject": "C71684 - TASK # 5 - Fieldwork Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18217235&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 29.920988,
-   "lon": -83.436745
-  },
-  {
-   "id": "8517144",
-   "name": "STANDARD-WOOD'S",
-   "address": "HWY 19",
-   "city": "SALEM",
-   "county": "TAYLOR",
-   "documents": [
-    {
-     "date": "2026-12-03",
-     "subject": "C68A8A- FWN TASK 5 OM RESCHEDULED-628517144",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18237014&repo=r-dbdcc2bc"
-    }
-   ],
-   "lat": 29.8872,
-   "lon": -83.412868
-  },
-  {
    "id": "8517297",
    "name": "BLUE STAR ENERGY",
    "address": "1027 MASON AVE",
@@ -5957,25 +5880,25 @@
    "lon": -81.04903
   },
   {
-   "id": "8517220",
-   "name": "FORNELL OIL CO",
-   "address": "642 CARSWELL AVE",
-   "city": "HOLLY HILL",
+   "id": "8517365",
+   "name": "EXXON-ELMER MASON",
+   "address": "4575 RIDGEWOOD AVE",
+   "city": "PORT ORANGE",
    "county": "VOLUSIA",
    "documents": [
     {
-     "date": "2026-12-03",
+     "date": "2026-12-17",
      "subject": "PRP SUBMISSION CONFIRMATION",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18216475&repo=r-dbdcc2bc"
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18257849&repo=r-dbdcc2bc"
     },
     {
-     "date": "2026-12-03",
-     "subject": "C69A6F - TASK # 5 - GWS Notification",
-     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18216476&repo=r-dbdcc2bc"
+     "date": "2026-12-17",
+     "subject": "C7D188 - TASK # 3 - Field Notification",
+     "link": "https://portal.laserfiche.com/Portal/DocView.aspx?id=18257850&repo=r-dbdcc2bc"
     }
    ],
-   "lat": 29.23615,
-   "lon": -81.039075
+   "lat": 29.137622,
+   "lon": -80.984128
   },
   {
    "id": "8517548",
