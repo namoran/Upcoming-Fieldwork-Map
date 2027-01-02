@@ -41,6 +41,8 @@ USER_AGENT = "fieldwork-map/1.1 (+https://github.com/namoran/Upcoming-Fieldwork-
 PAGE_SIZE = 100      # documents per Laserfiche GetSearchListing page
 BATCH = 100          # facility IDs per ArcGIS request
 PAUSE = 0.5          # seconds between paged/batched requests, to stay polite
+ARCGIS_RETRIES = 2   # retries for transient ArcGIS HTTP 5xx/network errors
+ARCGIS_BACKOFF = 2.0 # base delay (seconds) between ArcGIS retry attempts
 
 
 def parse_args():
@@ -205,45 +207,99 @@ def collect_documents(rows):
     return facilities
 
 
+def load_cached_facilities(out_path):
+    """Load valid cached facility metadata/coordinates from an existing output JSON."""
+    p = pathlib.Path(out_path)
+    if not p.exists():
+        return {}
+    try:
+        data = json.loads(p.read_text())
+    except (OSError, ValueError):
+        return {}
+    cached = {}
+    for fac in data.get("facilities") or []:
+        fid = str(fac.get("id") or "").strip()
+        lat, lon = fac.get("lat"), fac.get("lon")
+        if fid and isinstance(lat, (int, float)) and isinstance(lon, (int, float)):
+            cached[fid] = {
+                "name": str(fac.get("name") or "").strip(),
+                "address": str(fac.get("address") or "").strip(),
+                "city": str(fac.get("city") or "").strip(),
+                "county": str(fac.get("county") or "").strip().upper(),
+                "lat": lat,
+                "lon": lon,
+            }
+    return cached
+
+
 def look_up_facilities(session, ids):
     """Batch geocode facility IDs and fetch name/address/city/county from ArcGIS.
 
     Laserfiche document metadata no longer includes facility name, street address,
     or city, so we enrich each facility from the same ArcGIS layers already used
     for coordinates (STCM for numeric IDs, ERIC for ERIC-* IDs).
+
+    If FDEP's ArcGIS server returns transient HTTP 5xx or network errors, retry
+    briefly and return whatever was resolved so callers can fall back to cached
+    coordinates instead of failing the entire workflow.
     """
     numeric = [i for i in ids if i.isdigit()]
     eric = [i for i in ids if not i.isdigit()]
     found = {}
+    arcgis_down = {}
 
     def clean(value):
         return str(value).strip() if value is not None else ""
 
-    def query(url, where, key, out_fields, map_attrs):
-        resp = session.get(url, params={
-            "where": where,
-            "outFields": out_fields,
-            "returnGeometry": "true",
-            "outSR": "4326",
-            "f": "json",
-        }, timeout=90)
-        resp.raise_for_status()
-        body = resp.json()
-        if "error" in body:
-            raise SystemExit("ArcGIS error: %s" % body["error"])
-        for feature in body.get("features", []):
-            geom = feature.get("geometry") or {}
-            attrs = feature.get("attributes") or {}
-            if "x" in geom and "y" in geom and attrs.get(key) is not None:
-                info = map_attrs(attrs)
-                info["lat"] = round(geom["y"], 6)
-                info["lon"] = round(geom["x"], 6)
-                found[str(attrs[key])] = info
-        time.sleep(PAUSE)
+    def query(url, where, key, out_fields, map_attrs, label):
+        if arcgis_down.get(url):
+            return False
+        last_err = None
+        for attempt in range(ARCGIS_RETRIES + 1):
+            try:
+                resp = session.get(url, params={
+                    "where": where,
+                    "outFields": out_fields,
+                    "returnGeometry": "true",
+                    "outSR": "4326",
+                    "f": "json",
+                }, timeout=90)
+                if resp.status_code >= 500:
+                    last_err = "HTTP %d" % resp.status_code
+                else:
+                    resp.raise_for_status()
+                    body = resp.json()
+                    if "error" in body:
+                        raise SystemExit("ArcGIS error: %s" % body["error"])
+                    for feature in body.get("features", []):
+                        geom = feature.get("geometry") or {}
+                        attrs = feature.get("attributes") or {}
+                        if "x" in geom and "y" in geom and attrs.get(key) is not None:
+                            info = map_attrs(attrs)
+                            info["lat"] = round(geom["y"], 6)
+                            info["lon"] = round(geom["x"], 6)
+                            found[str(attrs[key])] = info
+                    time.sleep(PAUSE)
+                    return True
+            except requests.RequestException as exc:
+                last_err = str(exc)
+            except ValueError as exc:
+                last_err = "non-JSON response (%s)" % exc
+
+            if attempt < ARCGIS_RETRIES:
+                time.sleep(ARCGIS_BACKOFF * (attempt + 1))
+
+        arcgis_down[url] = True
+        print(
+            "  warning: ArcGIS %s unavailable after %d attempts (%s); skipping remaining batches"
+            % (label, ARCGIS_RETRIES + 1, last_err),
+            file=sys.stderr,
+        )
+        return False
 
     for start in range(0, len(numeric), BATCH):
         chunk = numeric[start:start + BATCH]
-        query(
+        ok = query(
             DWM_LAYER,
             "FACILITY_ID IN (%s)" % ",".join(chunk),
             "FACILITY_ID",
@@ -254,13 +310,16 @@ def look_up_facilities(session, ids):
                 "city": clean(a.get("CITY")),
                 "county": clean(a.get("COUNTY")).upper(),
             },
+            "STCM",
         )
+        if not ok:
+            break
         print("  geocoded %d/%d" % (min(start + BATCH, len(numeric)), len(numeric)))
 
     for start in range(0, len(eric), BATCH):
         chunk = eric[start:start + BATCH]
         quoted = ",".join("'%s'" % i.replace("'", "''") for i in chunk)
-        query(
+        ok = query(
             ERIC_LAYER,
             "ERIC_ID IN (%s)" % quoted,
             "ERIC_ID",
@@ -271,7 +330,10 @@ def look_up_facilities(session, ids):
                 "city": clean(a.get("CITY")),
                 "county": clean(a.get("COUNTY_NAME")).upper(),
             },
+            "ERIC",
         )
+        if not ok:
+            break
         print("  geocoded %d/%d (ERIC)" % (min(start + BATCH, len(eric)), len(eric)))
 
     return found
@@ -294,10 +356,18 @@ def main():
     facilities = collect_documents(rows)
     print("  %d facilities" % len(facilities))
 
+    cached_by_id = load_cached_facilities(args.out)
     info_by_id = look_up_facilities(session, list(facilities)) if facilities else {}
     placed, missing = [], []
+    from_arcgis, from_cache = 0, 0
     for fac in facilities.values():
         info = info_by_id.get(fac["id"])
+        if info:
+            from_arcgis += 1
+        else:
+            info = cached_by_id.get(fac["id"])
+            if info:
+                from_cache += 1
         if info:
             fac["name"] = info["name"] or fac["name"]
             fac["address"] = info["address"] or fac["address"]
@@ -308,6 +378,16 @@ def main():
             placed.append(fac)
         else:
             missing.append(fac)
+
+    if from_cache:
+        print("  used cached coordinates for %d facilities (ArcGIS resolved %d)"
+              % (from_cache, from_arcgis))
+
+    if facilities and not placed:
+        raise SystemExit(
+            "Unable to place any of %d facilities (ArcGIS unavailable and no cached matches); "
+            "leaving %s unchanged." % (len(facilities), args.out)
+        )
 
     placed.sort(key=lambda f: (f["county"], f["name"]))
     by_county = {}
