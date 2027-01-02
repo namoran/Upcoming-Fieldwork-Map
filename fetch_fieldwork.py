@@ -37,6 +37,13 @@ PORTAL_DOC_URL = "%s/DocView.aspx?id=%%s&repo=%s" % (PORTAL_BASE, PORTAL_REPO)
 DWM_LAYER = "https://ca.dep.state.fl.us/arcgis/rest/services/OpenData/DWM_STCM/MapServer/1/query"
 ERIC_LAYER = "https://ca.dep.state.fl.us/arcgis/rest/services/OpenData/CLEANUP_SP/MapServer/8/query"
 
+# Official U.S. EPA UST Finder FeatureServer on ArcGIS Online (38k+ FL STCM
+# facilities + 35k+ releases, keyed by "FL" + STCM FACILITY_ID). Used as a
+# fallback whenever FDEP's self-hosted ArcGIS server is unavailable.
+EPA_UST_FAC_LAYER = "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/UST_Finder_Feature_Layer_2/FeatureServer/0/query"
+EPA_UST_REL_LAYER = "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/UST_Finder_Feature_Layer_2/FeatureServer/1/query"
+EPA_BATCH = 50
+
 USER_AGENT = "fieldwork-map/1.1 (+https://github.com/namoran/Upcoming-Fieldwork-Map)"
 PAGE_SIZE = 100      # documents per Laserfiche GetSearchListing page
 BATCH = 100          # facility IDs per ArcGIS request
@@ -339,6 +346,68 @@ def look_up_facilities(session, ids):
     return found
 
 
+def look_up_epa_ust_finder(session, ids):
+    """Fallback lookup for numeric STCM facility IDs via EPA UST Finder.
+
+    EPA keys Florida records as "FL" + numeric STCM FACILITY_ID. Layer 0 holds
+    Facilities (38k+ FL records) and Layer 1 holds Releases (35k+ FL records).
+    """
+    remaining = [i for i in ids if i.isdigit()]
+    found = {}
+
+    def clean(value):
+        return str(value).strip() if value is not None else ""
+
+    def query_layer(url, target_ids, label):
+        for start in range(0, len(target_ids), EPA_BATCH):
+            chunk = target_ids[start:start + EPA_BATCH]
+            quoted = ",".join("'FL%s'" % i for i in chunk)
+            try:
+                resp = session.get(url, params={
+                    "where": "Facility_ID IN (%s)" % quoted,
+                    "outFields": "Facility_ID,Name,Address,City,County,Latitude,Longitude",
+                    "returnGeometry": "true",
+                    "outSR": "4326",
+                    "f": "json",
+                }, timeout=60)
+                if resp.status_code >= 500:
+                    print("  warning: EPA UST Finder %s returned HTTP %d" % (label, resp.status_code), file=sys.stderr)
+                    return
+                resp.raise_for_status()
+                body = resp.json()
+                if "error" in body:
+                    print("  warning: EPA UST Finder %s error: %s" % (label, body["error"]), file=sys.stderr)
+                    return
+                for feature in body.get("features", []):
+                    attrs = feature.get("attributes") or {}
+                    geom = feature.get("geometry") or {}
+                    raw_id = clean(attrs.get("Facility_ID"))
+                    fid = raw_id[2:] if raw_id.startswith("FL") else raw_id
+                    lat = geom.get("y") if isinstance(geom.get("y"), (int, float)) else attrs.get("Latitude")
+                    lon = geom.get("x") if isinstance(geom.get("x"), (int, float)) else attrs.get("Longitude")
+                    if fid and fid not in found and isinstance(lat, (int, float)) and isinstance(lon, (int, float)):
+                        found[fid] = {
+                            "name": clean(attrs.get("Name")),
+                            "address": clean(attrs.get("Address")),
+                            "city": clean(attrs.get("City")),
+                            "county": clean(attrs.get("County")).upper(),
+                            "lat": round(lat, 6),
+                            "lon": round(lon, 6),
+                        }
+            except (requests.RequestException, ValueError) as exc:
+                print("  warning: EPA UST Finder %s unavailable (%s)" % (label, exc), file=sys.stderr)
+                return
+            time.sleep(PAUSE)
+
+    if remaining:
+        query_layer(EPA_UST_FAC_LAYER, remaining, "Facilities")
+        still_missing = [i for i in remaining if i not in found]
+        if still_missing:
+            query_layer(EPA_UST_REL_LAYER, still_missing, "Releases")
+
+    return found
+
+
 def main():
     args = parse_args()
     today = dt.date.today()
@@ -358,16 +427,22 @@ def main():
 
     cached_by_id = load_cached_facilities(args.out)
     info_by_id = look_up_facilities(session, list(facilities)) if facilities else {}
+    unresolved = [fid for fid in facilities if fid not in info_by_id]
+    epa_by_id = look_up_epa_ust_finder(session, unresolved) if unresolved else {}
     placed, missing = [], []
-    from_arcgis, from_cache = 0, 0
+    from_arcgis, from_epa, from_cache = 0, 0, 0
     for fac in facilities.values():
         info = info_by_id.get(fac["id"])
         if info:
             from_arcgis += 1
         else:
-            info = cached_by_id.get(fac["id"])
+            info = epa_by_id.get(fac["id"])
             if info:
-                from_cache += 1
+                from_epa += 1
+            else:
+                info = cached_by_id.get(fac["id"])
+                if info:
+                    from_cache += 1
         if info:
             fac["name"] = info["name"] or fac["name"]
             fac["address"] = info["address"] or fac["address"]
@@ -379,9 +454,9 @@ def main():
         else:
             missing.append(fac)
 
-    if from_cache:
-        print("  used cached coordinates for %d facilities (ArcGIS resolved %d)"
-              % (from_cache, from_arcgis))
+    if from_epa or from_cache:
+        print("  resolved via FDEP ArcGIS: %d, EPA UST Finder: %d, cache: %d"
+              % (from_arcgis, from_epa, from_cache))
 
     if facilities and not placed:
         raise SystemExit(
